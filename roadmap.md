@@ -54,8 +54,10 @@
 - [x] Slide meme baru Keratin smoothing cowok 210.000 (sebelum slide ajakan); cek stiker harga, gambar unduhan, tes.
 
 # Poster New Year GSC
-- [ ] Tambahkan slide baru dengan MC, DJ Dityar, Saduli Ragap, dan tambahan RADJATA; foto asli, tanpa tanggal acara lama.
-- [ ] Periksa tampilan dan unduhan gambar resolusi penuh, lalu simpan perubahan.
+- [x] Tambahkan slide baru dengan MC, DJ Dityar, Saduli Ragap, dan tambahan RADJATA; foto asli, tanpa tanggal acara lama.
+- [x] Periksa tampilan dan unduhan gambar resolusi penuh, lalu simpan perubahan.
+- [x] Kepala slide sama dengan slide lain (Creative Company); Saduli Ragap digabung ke barisan pengisi di atas.
+- [ ] Ganti foto Saduli di barisan atas dengan poster lucu pembawa kendang — menunggu berkas gambar (di GitHub nempocreative hanya ada catatan alamatnya).
 
 # Migrasi dari GitHub
 - [x] Salin kode, slide, gambar unduhan, dan tes; tes lulus.

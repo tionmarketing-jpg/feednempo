@@ -1069,6 +1069,7 @@ function CelebrationSlide({ number }: { number: number }) {
         </header>
         <div className="feed-celebration-heading"><p>ONE NIGHT. A NEW CHAPTER.</p><h2>{e.title}<span>{e.subtitle}</span></h2><strong>{e.year}</strong></div>
         <div className="feed-celebration-cast">
+          <img className="feed-celebration-group" src={newYearSaduli.url} alt="Para pengisi Saduli Ragap berbusana adat Sunda" width={1068} height={1529} />
           <img className="feed-celebration-mc" src={newYearMc.url} alt="MC mengenakan setelan krem" width={552} height={1559} />
           <img className="feed-celebration-dj" src={newYearDj.url} alt="DJ Dityar dari poster referensi" width={540} height={1046} />
           <img className="feed-celebration-duo" src={newYearDuo.url} alt="Dua talent dengan setelan hitam" width={798} height={959} />
@@ -1077,7 +1078,7 @@ function CelebrationSlide({ number }: { number: number }) {
         </div>
         <div className="feed-celebration-radjata-name"><small>SPECIAL PERFORMANCE</small><img src={newYearRadjataLogo.url} alt="RADJATA" width={808} height={115} /></div>
         <div className="feed-celebration-lineup"><span>{e.mc}</span><i>✦</i><span>{e.dj}</span><i>✦</i><span>Live Performance</span></div>
-        <section className="feed-celebration-saduli"><img className="feed-celebration-group" src={newYearSaduli.url} alt="Para pengisi Saduli Ragap dari poster GitHub" width={1068} height={1529} /><div><small>BAJIDORAN & LIVE ENTERTAINMENT</small><h3>{e.group}</h3><p>Kendang Jaipong · Penari Bajidor · DJ Set</p></div><img className="feed-celebration-saduli-logo" src={newYearSaduliLogo.url} alt="Saduli Ragap Entertainment" width={1596} height={1211} /></section>
+        <section className="feed-celebration-saduli"><div><small>BAJIDORAN & LIVE ENTERTAINMENT</small><h3>{e.group}</h3><p>Kendang Jaipong · Penari Bajidor · DJ Set</p></div><img className="feed-celebration-saduli-logo" src={newYearSaduliLogo.url} alt="Saduli Ragap Entertainment" width={1596} height={1211} /></section>
         <footer className="feed-celebration-footer"><b>{e.venue}</b><p>{e.address}</p><span>Info & reservasi · {e.contact}</span><small>@nempo.id</small></footer>
       </div>
     </article>
