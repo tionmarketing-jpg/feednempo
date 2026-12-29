@@ -1,11 +1,11 @@
 {
-  "asset_id": "4285fa4c-ccbe-4384-a5e7-097da4402118",
-  "content_type": "image/jpeg",
-  "created_at": "2026-12-18T20:38:31Z",
+  "version": 1,
+  "asset_id": "413313ef-2959-4524-bef0-5bb7fc94cae9",
+  "project_id": "2116384c-f37c-475b-9927-5eb88668fea3",
+  "url": "/__l5e/assets-v1/413313ef-2959-4524-bef0-5bb7fc94cae9/nempo-ggs-meme-perming-cowok.jpg",
+  "r2_key": "a/v1/2116384c-f37c-475b-9927-5eb88668fea3/413313ef-2959-4524-bef0-5bb7fc94cae9/nempo-ggs-meme-perming-cowok.jpg",
   "original_filename": "nempo-ggs-meme-perming-cowok.jpg",
-  "project_id": "362fb345-a111-46e9-b9c8-6108f2a11195",
-  "r2_key": "a/v1/362fb345-a111-46e9-b9c8-6108f2a11195/4285fa4c-ccbe-4384-a5e7-097da4402118/nempo-ggs-meme-perming-cowok.jpg",
   "size": 378628,
-  "url": "/__l5e/assets-v1/4285fa4c-ccbe-4384-a5e7-097da4402118/nempo-ggs-meme-perming-cowok.jpg",
-  "version": 1
+  "content_type": "image/jpeg",
+  "created_at": "2026-12-29T17:23:48Z"
 }

@@ -17,10 +17,10 @@
     },
     {
       "capability": "CDN assets",
-      "source": "36 src/assets/*.asset.json pointers to source project 362fb345 (34 images, 2 videos); bytes are not in the repository and not readable from this project",
-      "outcome": "re-upload to this project",
-      "status": "blocked",
-      "next_action": "user provides the original files or the published URL of the source project"
+      "source": "36 src/assets/*.asset.json pointers (34 images, 2 videos) of the source project, downloaded from its published site meme-salon-glow-deals.lovable.app",
+      "outcome": "re-uploaded to this project, sizes match",
+      "status": "verified",
+      "next_action": null
     },
     {
       "capability": "schema",
@@ -87,17 +87,17 @@
     },
     {
       "capability": "cutover",
-      "source": "published site/domain of the source project unknown",
+      "source": "source published at meme-salon-glow-deals.lovable.app",
       "outcome": "user decision",
       "status": "pending",
       "next_action": "publish this project when ready"
     },
     {
       "capability": "verification",
-      "source": "vitest suite in src/test, build, preview",
+      "source": "17 vitest tests pass, build OK, all 29 slides load with no failed image in the browser",
       "outcome": "migrate",
-      "status": "pending",
-      "next_action": "re-check every slide once CDN assets are restored; 17 tests pass, build OK, viewer and slide picker checked at 390x844"
+      "status": "verified",
+      "next_action": null
     }
   ]
 }

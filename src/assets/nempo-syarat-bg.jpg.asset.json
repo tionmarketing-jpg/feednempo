@@ -1,11 +1,11 @@
 {
-  "asset_id": "5e5fc8e6-e789-482c-9f1d-f5121297533e",
-  "content_type": "image/jpeg",
-  "created_at": "2026-12-17T16:51:09Z",
+  "version": 1,
+  "asset_id": "aa9243f5-3be3-40e9-af73-334d0ef23745",
+  "project_id": "2116384c-f37c-475b-9927-5eb88668fea3",
+  "url": "/__l5e/assets-v1/aa9243f5-3be3-40e9-af73-334d0ef23745/nempo-syarat-bg.jpg",
+  "r2_key": "a/v1/2116384c-f37c-475b-9927-5eb88668fea3/aa9243f5-3be3-40e9-af73-334d0ef23745/nempo-syarat-bg.jpg",
   "original_filename": "nempo-syarat-bg.jpg",
-  "project_id": "362fb345-a111-46e9-b9c8-6108f2a11195",
-  "r2_key": "a/v1/362fb345-a111-46e9-b9c8-6108f2a11195/5e5fc8e6-e789-482c-9f1d-f5121297533e/nempo-syarat-bg.jpg",
   "size": 137482,
-  "url": "/__l5e/assets-v1/5e5fc8e6-e789-482c-9f1d-f5121297533e/nempo-syarat-bg.jpg",
-  "version": 1
+  "content_type": "image/jpeg",
+  "created_at": "2026-12-29T17:23:49Z"
 }

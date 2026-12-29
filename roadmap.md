@@ -59,4 +59,5 @@
 
 # Migrasi dari GitHub
 - [x] Salin kode, slide, gambar unduhan, dan tes; tes lulus.
-- [ ] Unggah ulang 36 gambar/video slide (src/assets) ke proyek ini — menunggu berkas asli atau alamat situs terbit proyek lama.
+- [x] Unggah ulang 36 gambar/video slide (src/assets) ke proyek ini.
+- [x] Buat gambar unduhan slide 29.
