@@ -1,0 +1,62 @@
+# Promo GGS Hair Studio
+- [x] Add slide 10: Nempo x GGS x Kalamuda promo, 30% off until 31 December 2026, four claim steps.
+- [x] Verify readability on desktop and mobile.
+- [x] Generate the high-resolution download image for slide 10.
+- [x] Add a test for the promo rule, run tests and commit.
+- [x] Replace the cartoon faces on slide 10 with funny cartoon versions of the two uploaded photos, refresh the download.
+- [x] Use the real faces from the two photos (not cartoon faces) for the sleigh riders on slide 10.
+- [x] Keep the two riders faces identical to the uploaded photos (no altered features).
+- [x] Paste the real photo faces onto the slide 10 riders so they match the photos exactly.
+- [x] Give slide 10 a different composition from the other slides: text on the left, image on the right.
+- [x] Refresh the slide 10 download image, run tests, commit.
+- [x] Slide 10: use the sleigh image as the full background instead of plain red; keep text left, people right.
+
+# Daftar treatment GGS (tanpa harga)
+- [x] Add slides 11-16 listing GGS Beauty and Barber treatments by category, with no prices.
+- [x] Check readability, generate download images, test, commit.
+- [x] Slide 17 (closing): how to use the GGS promo, from www.nempogarut.com/promo-ggs-beauty; check, download image, test, commit.
+
+# Meme Natal GGS (wajah meme viral, tidak diubah)
+- [x] Buat 6 gambar meme bertema Natal dari foto kiriman.
+- [x] Slide 18-23: meme promo dengan harga jadi setelah diskon 30%.
+- [x] Periksa tampilan, buat gambar unduhan, uji, simpan.
+
+# Susunan teks meme (slide 18-23)
+- [x] Kalimat lucu di balon ucapan dekat wajah, harga di stiker bulat di pojok.
+- [x] Kepala dan kaki slide meme sama dengan slide lain.
+- [x] Periksa tampilan, perbarui gambar unduhan, uji, simpan.
+
+# Slide 24: Kalian mau treatment apa?
+- [x] Slide ajakan berisi pertanyaan, pilihan treatment promo, dan www.nempogarut.com.
+- [x] Periksa tampilan, buat gambar unduhan, uji, simpan.
+- [x] Slide 24 pakai foto meme (naik motor, dicatok, baju Pinokio); daftar pilihan treatment dihapus.
+
+# Slide meme Totok wajah + masker
+- [x] Slide meme baru Totok wajah + masker 45.500 (slide 24); slide ajakan pindah ke 25.
+- [x] Teks stiker harga tidak boleh keluar lingkaran di semua slide meme (18–25); ukur dan rapikan.
+
+# Sampul meme bahasa Sunda
+- [x] Sampul meme (bahasa Sunda, slide 18): bau badan/bau rambut akhir tahun; ketemu pacar, keluarga, teman harus wangi; ketemu mantan biar nyesel.
+
+# Kostum meme dicampur
+- [x] Slide 19, 21, 22, 24, 25: kostum diganti (kurcaci, hiasan pohon Natal, Pinokio, malaikat, manusia salju); keterangan foto dan gambar unduhan diperbarui.
+
+# Label atas slide ajakan
+- [x] Ganti tulisan "Slide Selanjutnya" di kanan atas slide 26.
+
+# Slide meme Perming cowok
+- [x] Slide meme baru Perming cowok 175.000 (sebelum slide ajakan); cek stiker harga, gambar unduhan, tes.
+
+# Video animasi sampul
+- [ ] Buat video animasi dari poster sampul (slide 18).
+
+# Slide meme Keratin smoothing cowok
+- [x] Slide meme baru Keratin smoothing cowok 210.000 (sebelum slide ajakan); cek stiker harga, gambar unduhan, tes.
+
+# Poster New Year GSC
+- [ ] Tambahkan slide baru dengan MC, DJ Dityar, Saduli Ragap, dan tambahan RADJATA; foto asli, tanpa tanggal acara lama.
+- [ ] Periksa tampilan dan unduhan gambar resolusi penuh, lalu simpan perubahan.
+
+# Migrasi dari GitHub
+- [x] Salin kode, slide, gambar unduhan, dan tes; tes lulus.
+- [ ] Unggah ulang 36 gambar/video slide (src/assets) ke proyek ini — menunggu berkas asli atau alamat situs terbit proyek lama.

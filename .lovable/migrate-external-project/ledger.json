@@ -1,0 +1,103 @@
+{
+  "source": "github:sindiran17161/remix-of-remix-of-remix-of-remix-of-remix-of-nembo-feed-migration-5",
+  "capabilities": [
+    {
+      "capability": "code",
+      "source": "TanStack Start (Lovable template), single route src/routes/index.tsx, feed slide viewer",
+      "outcome": "migrate",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "static assets (repo)",
+      "source": "public/downloads (28 JPEG), public/nempo-kopdar-pastel-bg.jpg, favicon.png",
+      "outcome": "migrate",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "CDN assets",
+      "source": "36 src/assets/*.asset.json pointers to source project 362fb345 (34 images, 2 videos); bytes are not in the repository and not readable from this project",
+      "outcome": "re-upload to this project",
+      "status": "blocked",
+      "next_action": "user provides the original files or the published URL of the source project"
+    },
+    {
+      "capability": "schema",
+      "source": "none detected",
+      "outcome": "not applicable",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "records",
+      "source": "none detected",
+      "outcome": "not applicable",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "auth identities",
+      "source": "none detected",
+      "outcome": "not applicable",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "authorization",
+      "source": "none detected",
+      "outcome": "not applicable",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "uploaded file bytes",
+      "source": "none detected",
+      "outcome": "not applicable",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "external providers",
+      "source": "Google Fonts stylesheet only",
+      "outcome": "preserve",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "public endpoints, callbacks, webhooks",
+      "source": "none detected",
+      "outcome": "not applicable",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "schedules",
+      "source": "none detected",
+      "outcome": "not applicable",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "secrets",
+      "source": "no environment variables",
+      "outcome": "not applicable",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "cutover",
+      "source": "published site/domain of the source project unknown",
+      "outcome": "user decision",
+      "status": "pending",
+      "next_action": "publish this project when ready"
+    },
+    {
+      "capability": "verification",
+      "source": "vitest suite in src/test, build, preview",
+      "outcome": "migrate",
+      "status": "pending",
+      "next_action": "re-check every slide once CDN assets are restored; 17 tests pass, build OK, viewer and slide picker checked at 390x844"
+    }
+  ]
+}
