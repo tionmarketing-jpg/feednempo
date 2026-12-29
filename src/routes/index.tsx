@@ -492,18 +492,22 @@ function TikTokIcon() {
   );
 }
 
+function SlideBrand() {
+  return (
+    <div className="feed-brand">
+      <img className="feed-logo" src={logoAsset.url} alt="Logo Nempo.id" width={336} height={336} />
+      <div className="feed-brand-text">
+        <p className="feed-brand-name">{brand.name}</p>
+        <p className="feed-brand-partner">{brand.partner}</p>
+      </div>
+    </div>
+  );
+}
+
 function SlideHeader({ chip }: { chip: string }) {
   return (
     <header className="feed-header">
-      <div className="feed-brand">
-        <img className="feed-logo" src={logoAsset.url} alt="Logo Nempo.id" width={336} height={336} />
-        <div className="feed-brand-text">
-          <p className="feed-brand-name">{brand.name}</p>
-          <p className="feed-brand-partner">
-            {brand.partner}
-          </p>
-        </div>
-      </div>
+      <SlideBrand />
       <p className="feed-chip">{chip}</p>
     </header>
   );
@@ -1060,7 +1064,7 @@ function CelebrationSlide({ number }: { number: number }) {
       <div className="feed-slide feed-celebration">
         <img className="feed-bg" src={newYearBackground.url} alt="" width={1104} height={1472} fetchPriority="high" />
         <header className="feed-celebration-header">
-          <span className="feed-celebration-brand"><img src={logoAsset.url} alt="Nempo" width={72} height={72} /><span><b>NEMPO.ID</b><small>× Kala Muda</small></span></span>
+          <SlideBrand />
           <img className="feed-celebration-gsc" src={newYearGscLogo.url} alt="Good Story Cafe" width={100} height={100} />
         </header>
         <div className="feed-celebration-heading"><p>ONE NIGHT. A NEW CHAPTER.</p><h2>{e.title}<span>{e.subtitle}</span></h2><strong>{e.year}</strong></div>

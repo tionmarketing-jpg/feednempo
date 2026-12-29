@@ -1688,11 +1688,7 @@
 /* New Year event only: original cutouts, black/gold with RADJATA violet. */
 .feed-celebration { --ny-gold: #f1d38b; --ny-cream: #fff8e6; --ny-night: #080916; color: var(--ny-cream); background: var(--ny-night); }
 .feed-celebration p, .feed-celebration h2, .feed-celebration h3 { margin: 0; }
-.feed-celebration-header { position: absolute; inset: calc(50 * var(--u)) calc(60 * var(--u)) auto; display: flex; align-items: center; justify-content: space-between; }
-.feed-celebration-brand { display: flex; align-items: center; gap: calc(18 * var(--u)); font-family: var(--font-brand); }
-.feed-celebration-brand img { width: calc(78 * var(--u)); height: calc(78 * var(--u)); object-fit: contain; }
-.feed-celebration-brand b { display: block; font-size: calc(31 * var(--u)); letter-spacing: .08em; }
-.feed-celebration-brand small { display: block; font-size: calc(23 * var(--u)); }
+.feed-celebration-header { position: absolute; inset: calc(80 * var(--u)) calc(72 * var(--u)) auto; display: flex; align-items: center; justify-content: space-between; }
 .feed-celebration-gsc { width: calc(104 * var(--u)); height: calc(96 * var(--u)); object-fit: contain; border-radius: calc(16 * var(--u)); }
 .feed-celebration-heading { position: absolute; top: calc(185 * var(--u)); left: calc(60 * var(--u)); right: calc(60 * var(--u)); text-align: center; }
 .feed-celebration-heading p { font-size: calc(22 * var(--u)); letter-spacing: .24em; color: var(--ny-gold); }
