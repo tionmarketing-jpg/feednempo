@@ -1688,7 +1688,7 @@
 /* New Year event only: neon night city with a billboard holding the cast. Positions follow the background image. */
 .feed-celebration { --ny-blue: #1d4bff; --ny-sky: #6fc3ff; --ny-pink: #ff4fb4; --ny-cream: #ffffff; --ny-night: #060a2e; --ny-condensed: "Bebas Neue", "Outfit", sans-serif; color: var(--ny-cream); background: var(--ny-night); }
 .feed-celebration p, .feed-celebration h2, .feed-celebration h3, .feed-celebration ul { margin: 0; padding: 0; list-style: none; }
-.feed-celebration::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(#060a2ecc, transparent 24%, transparent 66%, #060a2ed9 92%); }
+.feed-celebration::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(20% 6% at 24% 9%, #060a2ed9 40%, transparent), linear-gradient(#060a2e59, transparent 20%, transparent 66%, #060a2ed9 92%); }
 .feed-celebration > :not(.feed-bg) { z-index: 1; }
 .feed-celebration .feed-bg { transform: scale(1.2); transform-origin: 50% 10.4%; }
 .feed-celebration-header { position: absolute; inset: calc(80 * var(--u)) calc(72 * var(--u)) auto; display: flex; align-items: center; justify-content: space-between; }
@@ -1730,7 +1730,8 @@
 .feed-celebration-footer { position: absolute; top: calc(1246 * var(--u)); right: calc(72 * var(--u)); text-align: right; font-family: var(--font-brand); text-shadow: 0 calc(2 * var(--u)) calc(14 * var(--u)) var(--ny-night); }
 .feed-celebration-footer b { display: block; font-size: calc(31 * var(--u)); font-weight: 800; line-height: 1.1; text-transform: uppercase; }
 .feed-celebration .feed-celebration-footer p { font-size: calc(23 * var(--u)); font-weight: 500; line-height: 1.2; margin-top: calc(2 * var(--u)); }
-.feed-celebration-closing { position: absolute; top: calc(1328 * var(--u)); left: calc(72 * var(--u)); white-space: nowrap; text-shadow: 0 calc(2 * var(--u)) calc(16 * var(--u)) var(--ny-night), 0 0 calc(30 * var(--u)) var(--ny-night); }
+.feed-celebration-closing { position: absolute; top: calc(1246 * var(--u)); left: calc(72 * var(--u)); white-space: nowrap; text-shadow: 0 calc(2 * var(--u)) calc(16 * var(--u)) var(--ny-night), 0 0 calc(30 * var(--u)) var(--ny-night); }
+.feed-celebration-closing time { display: block; margin-bottom: calc(48 * var(--u)); font-family: var(--font-brand); font-size: calc(31 * var(--u)); font-weight: 800; line-height: 1.1; text-transform: uppercase; }
 .feed-celebration-closing p { font-family: var(--font-script); font-size: calc(30 * var(--u)); line-height: 1.1; }
 .feed-celebration-closing small { display: block; margin-top: calc(4 * var(--u)); line-height: 1.1; font-family: var(--font-brand); font-size: calc(27 * var(--u)); font-weight: 600; letter-spacing: .02em; }
 .feed-celebration-closing b { font-weight: 800; color: var(--ny-sky); }

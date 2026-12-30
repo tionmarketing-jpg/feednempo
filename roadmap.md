@@ -92,3 +92,5 @@
 - [x] Slide 29: info reservasi digabung dengan alamat; kalimat penutup pindah ke kiri bawah.
 - [x] Slide 29: teks "Satu malam, sejuta cerita" dikecilkan sebanding dengan "Organized by nempo.id".
 - [x] Slide 29: jarak "Satu malam" ke "Organized by" dirapatkan.
+- [x] Slide 29: hiasan kembang api tahun baru yang mewah di latar.
+- [x] Slide 29: tanggal "31 Desember 2026" di atas "Satu malam", sejajar dan sebanding dengan alamat.

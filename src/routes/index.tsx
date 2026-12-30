@@ -53,7 +53,7 @@ import memeCoverAsset from "@/assets/nempo-ggs-meme-sampul-cium-ketek.jpg.asset.
 import memeCoverSceneAsset from "@/assets/nempo-ggs-meme-sampul-adegan.mp4.asset.json";
 import memeCoverVideoAsset from "@/assets/nempo-slide-18-video.mp4.asset.json";
 import memeAskAsset from "@/assets/nempo-ggs-meme-motor-catok.jpg.asset.json";
-import newYearBackground from "@/assets/newyear-neon-city.jpg.asset.json";
+import newYearBackground from "@/assets/newyear-neon-fireworks.jpg.asset.json";
 import newYearRadjata from "@/assets/newyear-radjata.png.asset.json";
 import newYearDuo from "@/assets/newyear-duo.png.asset.json";
 import newYearSinger from "@/assets/newyear-singer.png.asset.json";
@@ -1059,6 +1059,7 @@ const newYearEvent = {
   group: "Saduli Ragap",
   band: "Radjata",
   guest: "Banai",
+  date: "31 Desember 2026",
   venue: "Good Story Cafe",
   address: "Jl. Sudirman Copong No. 11 · Garut",
   contact: "08211612930",
@@ -1097,7 +1098,7 @@ function CelebrationSlide({ number }: { number: number }) {
         <p className="feed-celebration-tagline"><span>One Night</span><b>{e.title} {e.year}</b><span>A New Chapter</span></p>
         <ul className="feed-celebration-perks"><li>Live Performance</li><li>Bajidoran</li><li>DJ Set</li></ul>
         <footer className="feed-celebration-footer"><b>@ {e.venue}</b><p>{e.address}</p><div className="feed-celebration-contact"><small>Info & reservasi</small><strong>{e.contact}</strong></div></footer>
-        <div className="feed-celebration-closing"><p>{e.closing[0]} {e.closing[1]}</p><small>Organized by <b>{e.organizer}</b></small></div>
+        <div className="feed-celebration-closing"><time dateTime="2026-12-31">{e.date}</time><p>{e.closing[0]} {e.closing[1]}</p><small>Organized by <b>{e.organizer}</b></small></div>
       </div>
     </article>
   );
