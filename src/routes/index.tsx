@@ -60,6 +60,7 @@ import newYearSinger from "@/assets/newyear-singer.png.asset.json";
 import newYearMc from "@/assets/newyear-mc.png.asset.json";
 import newYearDj from "@/assets/newyear-dj.png.asset.json";
 import newYearSaduli from "@/assets/newyear-saduli-kendang.png.asset.json";
+import newYearPenari from "@/assets/newyear-saduli-penari.png.asset.json";
 import newYearRadjataLogo from "@/assets/newyear-radjata-logo.png.asset.json";
 import newYearSaduliLogo from "@/assets/newyear-saduli-logo.png.asset.json";
 import newYearGscLogo from "@/assets/newyear-gsc-logo.jpg.asset.json";
@@ -1074,6 +1075,7 @@ function CelebrationSlide({ number }: { number: number }) {
           <img className="feed-celebration-dj" src={newYearDj.url} alt="DJ Dityar dari poster referensi" width={540} height={1046} />
           <img className="feed-celebration-duo" src={newYearDuo.url} alt="Dua talent dengan setelan hitam" width={798} height={959} />
           <img className="feed-celebration-singer" src={newYearSinger.url} alt="Talent perempuan duduk di stool" width={663} height={1193} />
+          <img className="feed-celebration-dancers" src={newYearPenari.url} alt="Tiga penari Bajidor Saduli Ragap berkebaya ungu sedang tertawa" width={691} height={464} />
           <img className="feed-celebration-radjata" src={newYearRadjata.url} alt="RADJATA memakai jaket hitam dan kacamata" width={516} height={1055} />
         </div>
         <div className="feed-celebration-radjata-name"><small>SPECIAL PERFORMANCE</small><img src={newYearRadjataLogo.url} alt="RADJATA" width={808} height={115} /></div>
