@@ -81,3 +81,5 @@
 - [x] Slide 29: nama MC Aksal memakai logo kiriman pengguna.
 - [x] Slide 29: tulisan Saduli Ragap bergaya huruf melengkung emas.
 - [x] Slide 29: ukuran nama pengisi disamakan, posisi orang dan nama seimbang.
+- [x] Slide 29: pria berjas krem tim Radjata diturunkan dan ditengahkan.
+- [x] Slide 29: Saduli digeser ke kiri dekat MC supaya Banai tidak terhimpit.
