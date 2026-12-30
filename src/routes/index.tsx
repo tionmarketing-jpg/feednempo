@@ -56,6 +56,8 @@ import gscHall from "@/assets/gsc_ruang_dalam.jpg.asset.json";
 import gscCrowd from "@/assets/gsc_ruang_kumpul.jpg.asset.json";
 import gscMusic from "@/assets/gsc_live_music.jpg.asset.json";
 import gscTerrace from "@/assets/gsc_teras.jpg.asset.json";
+import locationVideo from "@/assets/nempo-slide-30-video-preview.mp4.asset.json";
+import locationVideoHd from "@/assets/nempo-slide-30-video-hd.mp4.asset.json";
 import newYearVideo from "@/assets/nempo-slide-29-video-preview.mp4.asset.json";
 import newYearVideoHd from "@/assets/nempo-slide-29-video-hd.mp4.asset.json";
 import memeAskAsset from "@/assets/nempo-ggs-meme-motor-catok.jpg.asset.json";
@@ -1150,6 +1152,7 @@ function LocationSlide({ number }: { number: number }) {
           <div className="feed-celebration-plate"><b>@ {e.venue}</b><p>{e.address}</p></div>
         </div>
         <p className="feed-location-contact">Info & reservasi <strong>{e.contact}</strong></p>
+        <SlideVideo src={locationVideo.url} />
       </div>
     </article>
   );
@@ -1176,7 +1179,7 @@ const deck: { title: string; content: ReactNode; video?: string }[] = [
   })),
   { title: "Kalian Mau Treatment Apa?", content: <AskSlide number={MEME_FIRST_SLIDE + ggsMemes.length} /> },
   { title: "New Year Celebration · GSC", content: <CelebrationSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 1} />, video: newYearVideoHd.url },
-  { title: "Lokasi Good Story Cafe", content: <LocationSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 2} /> },
+  { title: "Lokasi Good Story Cafe", content: <LocationSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 2} />, video: locationVideoHd.url },
 ];
 
 function FeedPage() {

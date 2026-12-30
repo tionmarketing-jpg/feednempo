@@ -99,4 +99,4 @@
 - [x] Slide 29: versi video animasi (kembang api, tulisan New Year hidup, lampu disko hidup) dengan tombol unduh.
 - [x] Slide 29: teks tanggal dan nama tempat/alamat bergerak di video.
 - [x] Slide 29: video unduhan resolusi tinggi 2160x2880 dipasang.
-- [ ] Slide 30: lokasi Good Story Cafe dari foto asli (10 foto + 6 tambahan), dengan video dan tombol unduh.
+- [x] Slide 30: lokasi Good Story Cafe dari foto asli (10 foto + 6 tambahan), dengan video dan tombol unduh.
