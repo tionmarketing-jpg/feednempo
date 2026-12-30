@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "08504bfd-5a4c-43e1-8867-35e704a92f20",
-  "project_id": "31ffab9c-8cd4-4af3-aa8f-840590ab60d7",
-  "url": "/__l5e/assets-v1/08504bfd-5a4c-43e1-8867-35e704a92f20/gsc_ruang_dalam.jpg",
-  "r2_key": "a/v1/31ffab9c-8cd4-4af3-aa8f-840590ab60d7/08504bfd-5a4c-43e1-8867-35e704a92f20/gsc_ruang_dalam.jpg",
-  "original_filename": "gsc_ruang_dalam.jpg",
-  "size": 498710,
   "content_type": "image/jpeg",
-  "created_at": "2026-12-30T07:54:31Z"
+  "created_at": "2026-12-30T07:54:31Z",
+  "original_filename": "gsc_ruang_dalam.jpg",
+  "project_id": "e219f5d8-b383-4f9a-b996-2620d69ccd2e",
+  "r2_key": "a/v1/e219f5d8-b383-4f9a-b996-2620d69ccd2e/08504bfd-5a4c-43e1-8867-35e704a92f20/gsc_ruang_dalam.jpg",
+  "size": 498710,
+  "url": "/__l5e/assets-v1/08504bfd-5a4c-43e1-8867-35e704a92f20/gsc_ruang_dalam.jpg",
+  "version": 1
 }
