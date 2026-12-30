@@ -58,7 +58,7 @@ import locationVideo from "@/assets/nempo-slide-30-kubus-preview.mp4.asset.json"
 import locationVideoHd from "@/assets/nempo-slide-30-kubus-hd.mp4.asset.json";
 import newYearVideo from "@/assets/nempo-slide-29-video-preview.mp4.asset.json";
 import newYearVideoHd from "@/assets/nempo-slide-29-video-hd.mp4.asset.json";
-import newYearVideoStory from "@/assets/nempo-slide-29-video-story.mp4.asset.json";
+import newYearVideoStory from "@/assets/nempo-slide-29-video-full-story.mp4.asset.json";
 import memeAskAsset from "@/assets/nempo-ggs-meme-motor-catok.jpg.asset.json";
 import newYearBackground from "@/assets/newyear-neon-fireworks-hd.jpg.asset.json";
 import newYearRadjata from "@/assets/newyear-radjata.png.asset.json";
