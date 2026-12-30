@@ -48,7 +48,7 @@
 - [x] Slide meme baru Perming cowok 175.000 (sebelum slide ajakan); cek stiker harga, gambar unduhan, tes.
 
 # Video animasi sampul
-- [ ] Buat video animasi dari poster sampul (slide 18).
+- [x] Buat video animasi dari poster sampul (slide 18).
 
 # Slide meme Keratin smoothing cowok
 - [x] Slide meme baru Keratin smoothing cowok 210.000 (sebelum slide ajakan); cek stiker harga, gambar unduhan, tes.
@@ -96,4 +96,4 @@
 - [x] Slide 29: tanggal "31 Desember 2026" di atas "Satu malam", sejajar dan sebanding dengan alamat.
 - [x] Slide 29: tanggal dan nama tempat/alamat diberi kotak emas.
 - [x] Slide 29: gambar unduhan dibuat setajam mungkin (teks dan foto).
-- [ ] Slide 29: versi video animasi (kembang api, tulisan New Year hidup, lampu disko hidup) dengan tombol unduh.
+- [x] Slide 29: versi video animasi (kembang api, tulisan New Year hidup, lampu disko hidup) dengan tombol unduh.

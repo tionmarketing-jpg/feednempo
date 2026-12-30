@@ -11,4 +11,13 @@ describe("New Year slide performers", () => {
     expect(names).toEqual(["MC Aksal", "Saduli Ragap", "Banai", "Radjata", "DJ Dityar"]);
     expect(screen.queryByAltText("Saduli Ragap Entertainment")).toBeNull();
   });
+
+  it("plays the animated version on the slide and offers it as a download", () => {
+    const { container } = render(<Index selectedSlide={29} />);
+    const src = container.querySelector("video")?.getAttribute("src");
+    expect(src).toMatch(/\.mp4$/);
+    const link = screen.getByRole("link", { name: "Download video" });
+    expect(link.getAttribute("href")).toBe(src);
+    expect(link.getAttribute("download")).toBe("nempo-slide-29.mp4");
+  });
 });

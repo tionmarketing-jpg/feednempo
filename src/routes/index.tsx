@@ -52,6 +52,7 @@ import memeKeratinAsset from "@/assets/nempo-ggs-meme-keratin-cowok-pendek.jpg.a
 import memeCoverAsset from "@/assets/nempo-ggs-meme-sampul-cium-ketek.jpg.asset.json";
 import memeCoverSceneAsset from "@/assets/nempo-ggs-meme-sampul-adegan.mp4.asset.json";
 import memeCoverVideoAsset from "@/assets/nempo-slide-18-video.mp4.asset.json";
+import newYearVideo from "@/assets/nempo-slide-29-video.mp4.asset.json";
 import memeAskAsset from "@/assets/nempo-ggs-meme-motor-catok.jpg.asset.json";
 import newYearBackground from "@/assets/newyear-neon-fireworks-hd.jpg.asset.json";
 import newYearRadjata from "@/assets/newyear-radjata.png.asset.json";
@@ -1069,6 +1070,17 @@ const newYearEvent = {
 
 function CelebrationSlide({ number }: { number: number }) {
   const e = newYearEvent;
+  const video = useRef<HTMLVideoElement | null>(null);
+  useEffect(() => {
+    const start = async () => {
+      const element = video.current;
+      if (!element || getComputedStyle(element).display === "none") return;
+      // Server-rendered markup has no muted attribute, so phones may refuse the first autoplay.
+      element.muted = true;
+      try { await element.play(); } catch { /* The still slide stays visible underneath. */ }
+    };
+    void start();
+  }, []);
   return (
     <article className="feed-frame" aria-label={`Slide ${number}: New Year GSC bersama RADJATA dan Saduli Ragap`}>
       <div className="feed-slide feed-celebration">
@@ -1099,6 +1111,7 @@ function CelebrationSlide({ number }: { number: number }) {
         <ul className="feed-celebration-perks"><li>Live Performance</li><li>Bajidoran</li><li>DJ Set</li></ul>
         <footer className="feed-celebration-footer"><div className="feed-celebration-plate"><b>@ {e.venue}</b><p>{e.address}</p></div><div className="feed-celebration-contact"><small>Info & reservasi</small><strong>{e.contact}</strong></div></footer>
         <div className="feed-celebration-closing"><time className="feed-celebration-plate" dateTime="2026-12-31">{e.date}</time><p>{e.closing[0]} {e.closing[1]}</p><small>Organized by <b>{e.organizer}</b></small></div>
+        <video ref={video} className="feed-celebration-video" src={newYearVideo.url} width={1080} height={1440} autoPlay muted loop playsInline preload="auto" aria-hidden="true" tabIndex={-1} />
       </div>
     </article>
   );
@@ -1124,7 +1137,7 @@ const deck: { title: string; content: ReactNode; video?: string }[] = [
     video: slide.videoDownload,
   })),
   { title: "Kalian Mau Treatment Apa?", content: <AskSlide number={MEME_FIRST_SLIDE + ggsMemes.length} /> },
-  { title: "New Year Celebration · GSC", content: <CelebrationSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 1} /> },
+  { title: "New Year Celebration · GSC", content: <CelebrationSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 1} />, video: newYearVideo.url },
 ];
 
 function FeedPage() {
