@@ -63,6 +63,7 @@ import newYearSingerTwo from "@/assets/newyear-singer-two.png.asset.json";
 import newYearRadjataLogo from "@/assets/newyear-radjata-wordmark.png.asset.json";
 import newYearBanai from "@/assets/newyear-banai.png.asset.json";
 import newYearBanaiLogo from "@/assets/newyear-banai-wordmark.png.asset.json";
+import newYearAksalLogo from "@/assets/newyear-aksal-wordmark.png.asset.json";
 import newYearSaduliTulisan from "@/assets/newyear-saduli-huruf.png.asset.json";
 import newYearDityarLogo from "@/assets/newyear-dityar-wordmark.png.asset.json";
 import newYearSaduli from "@/assets/newyear-saduli-sembilan.png.asset.json";
@@ -1088,7 +1089,7 @@ function CelebrationSlide({ number }: { number: number }) {
           <li><img src={newYearSaduliTulisan.url} alt={e.group} width={806} height={155} /></li>
           <li><img src={newYearRadjataLogo.url} alt={e.band} width={814} height={123} /></li>
           <li><img src={newYearBanaiLogo.url} alt={e.guest} width={922} height={325} /></li>
-          <li>{e.mc}</li>
+          <li><img src={newYearAksalLogo.url} alt={e.mc} width={900} height={399} /></li>
           <li><img src={newYearDityarLogo.url} alt={e.dj} width={900} height={410} /></li>
         </ul>
         <p className="feed-celebration-tagline"><span>One Night</span><b>{e.title} {e.year}</b><span>A New Chapter</span></p>

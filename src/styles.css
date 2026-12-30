@@ -1714,11 +1714,12 @@
 .feed-celebration-names li:nth-child(1) { left: calc(180 * var(--u)); }
 .feed-celebration-names li:nth-child(2) { left: calc(458 * var(--u)); }
 .feed-celebration-names li:nth-child(3) { left: calc(696 * var(--u)); }
-.feed-celebration-names li:nth-child(4) { left: calc(823 * var(--u)); }
+.feed-celebration-names li:nth-child(4) { left: calc(825 * var(--u)); }
 .feed-celebration-names li:nth-child(5) { left: calc(962 * var(--u)); }
 .feed-celebration-names li:nth-child(1) img { width: calc(226 * var(--u)); }
 .feed-celebration-names li:nth-child(2) img { width: calc(268 * var(--u)); }
 .feed-celebration-names li:nth-child(3) img { width: calc(100 * var(--u)); }
+.feed-celebration-names li:nth-child(4) img { width: calc(132 * var(--u)); }
 .feed-celebration-names li:nth-child(5) img { width: calc(116 * var(--u)); }
 .feed-celebration-tagline { position: absolute; top: calc(1110 * var(--u)); left: calc(72 * var(--u)); display: grid; font-family: var(--ny-condensed); font-size: calc(38 * var(--u)); line-height: 1; letter-spacing: .02em; text-transform: uppercase; text-shadow: 0 calc(2 * var(--u)) calc(16 * var(--u)) var(--ny-night); }
 .feed-celebration-tagline b { font-weight: 400; color: var(--ny-sky); }
