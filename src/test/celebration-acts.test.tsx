@@ -1,13 +1,14 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, within } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import { Index } from "@/routes/index";
 
-// Slide New Year: kelima nama pengisi tampil rata dalam satu daftar, tanpa logo Saduli.
+// Slide New Year: tiap nama berada di bawah orangnya, jadi urutannya mengikuti posisi foto dari kiri ke kanan.
 describe("New Year slide performers", () => {
-  it("lists the five performers in order with no Saduli logo", () => {
+  it("names the five performers once each, in photo order, with no Saduli logo", () => {
     render(<Index selectedSlide={29} />);
-    const names = screen.getAllByRole("listitem").map((li) => li.textContent);
-    expect(names.slice(1, 6)).toEqual(["Saduli Ragap", "Radjata", "DJ Dityar", "MC Aksal", "Banai"]);
+    const list = screen.getByRole("list", { name: "Pengisi acara" });
+    const names = within(list).getAllByRole("listitem").map((li) => li.textContent || li.querySelector("img")?.alt);
+    expect(names).toEqual(["Saduli Ragap", "Radjata", "Banai", "MC Aksal", "DJ Dityar"]);
     expect(screen.queryByAltText("Saduli Ragap Entertainment")).toBeNull();
   });
 });

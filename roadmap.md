@@ -75,3 +75,5 @@
 - [x] Slide 29: gelas dihapus, kembali ke papan reklame (billboard); rapikan susunan, perbarui gambar unduhan, uji, simpan.
 - [x] Slide 29: logo RADJATA di depan tim Radjata.
 - [x] Slide 29: tambah foto dan logo Banai sebagai pengisi acara, namanya masuk daftar.
+- [x] Slide 29: semua nama pengisi tepat di bawah orangnya, posisi orang diatur ulang.
+- [x] Slide 29: pasang nama DJ (kiriman IMG_7232) di bawah DJ yang fotonya menyamping.
