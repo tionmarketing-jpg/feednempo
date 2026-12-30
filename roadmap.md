@@ -84,3 +84,5 @@
 - [x] Slide 29: pria berjas krem tim Radjata diturunkan dan ditengahkan.
 - [x] Slide 29: Saduli digeser ke kiri dekat MC supaya Banai tidak terhimpit.
 - [x] Slide 29: MC di belakang grup Saduli (sama seperti DJ di belakang Radjata), tangan penari di depan.
+- [x] Slide 29: tinggi tim Radjata disamakan dengan grup Saduli.
+- [x] Slide 29: teks New Year di tengah awan, tidak mengenai tepi bentuknya.

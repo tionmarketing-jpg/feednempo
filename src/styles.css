@@ -1693,19 +1693,19 @@
 .feed-celebration .feed-bg { transform: scale(1.2); transform-origin: 50% 10.4%; }
 .feed-celebration-header { position: absolute; inset: calc(80 * var(--u)) calc(72 * var(--u)) auto; display: flex; align-items: center; justify-content: space-between; }
 .feed-celebration-gsc { width: calc(104 * var(--u)); height: calc(96 * var(--u)); object-fit: contain; border-radius: calc(16 * var(--u)); }
-.feed-celebration-heading { position: absolute; top: calc(193 * var(--u)); left: calc(282 * var(--u)); width: calc(516 * var(--u)); height: calc(216 * var(--u)); display: grid; place-content: center; text-align: center; color: var(--ny-blue); transform: rotate(-4deg); }
-.feed-celebration-heading h2 { font-family: var(--font-script); font-weight: 400; font-size: calc(100 * var(--u)); line-height: 1.1; text-shadow: 0 0 calc(10 * var(--u)) #ffffff, 0 0 calc(22 * var(--u)) #8fd0ff; }
-.feed-celebration-heading p { font-family: var(--font-brand); font-weight: 800; font-size: calc(30 * var(--u)); letter-spacing: .12em; text-transform: uppercase; }
-.feed-celebration-heading strong { font-size: calc(41 * var(--u)); letter-spacing: .06em; }
+.feed-celebration-heading { position: absolute; top: calc(217 * var(--u)); left: calc(281 * var(--u)); width: calc(516 * var(--u)); height: calc(216 * var(--u)); display: grid; place-content: center; text-align: center; color: var(--ny-blue); transform: rotate(-3deg); }
+.feed-celebration-heading h2 { font-family: var(--font-script); font-weight: 400; font-size: calc(84 * var(--u)); line-height: 1.1; text-shadow: 0 0 calc(10 * var(--u)) #ffffff, 0 0 calc(22 * var(--u)) #8fd0ff; }
+.feed-celebration-heading p { font-family: var(--font-brand); font-weight: 800; font-size: calc(28 * var(--u)); letter-spacing: .12em; text-transform: uppercase; }
+.feed-celebration-heading strong { font-size: calc(38 * var(--u)); letter-spacing: .06em; }
 .feed-celebration-cast { position: absolute; left: calc(24 * var(--u)); top: calc(448 * var(--u)); width: calc(1032 * var(--u)); height: calc(520 * var(--u)); pointer-events: none; }
 .feed-celebration-cast img { position: absolute; object-fit: contain; object-position: bottom; filter: drop-shadow(0 0 calc(12 * var(--u)) #1b0a55aa); }
 .feed-celebration-group { left: calc(78 * var(--u)); top: calc(156 * var(--u)); width: calc(366 * var(--u)); height: calc(364 * var(--u)); }
 .feed-celebration-dj { left: calc(842 * var(--u)); top: calc(110 * var(--u)); width: calc(201 * var(--u)); height: calc(410 * var(--u)); }
-.feed-celebration-suit { left: calc(698 * var(--u)); top: calc(190 * var(--u)); width: calc(128 * var(--u)); height: calc(360 * var(--u)); }
+.feed-celebration-suit { left: calc(702 * var(--u)); top: calc(152 * var(--u)); width: calc(141 * var(--u)); height: calc(396 * var(--u)); }
 .feed-celebration-mc { left: calc(-8 * var(--u)); top: calc(106 * var(--u)); width: calc(183 * var(--u)); height: calc(414 * var(--u)); }
-.feed-celebration-duo { left: calc(658 * var(--u)); top: calc(264 * var(--u)); width: calc(213 * var(--u)); height: calc(256 * var(--u)); }
-.feed-celebration-singer { left: calc(570 * var(--u)); top: calc(246 * var(--u)); width: calc(151 * var(--u)); height: calc(274 * var(--u)); }
-.feed-celebration-singer-two { left: calc(773 * var(--u)); top: calc(258 * var(--u)); width: calc(139 * var(--u)); height: calc(262 * var(--u)); }
+.feed-celebration-duo { left: calc(658 * var(--u)); top: calc(238 * var(--u)); width: calc(234 * var(--u)); height: calc(282 * var(--u)); }
+.feed-celebration-singer { left: calc(562 * var(--u)); top: calc(219 * var(--u)); width: calc(166 * var(--u)); height: calc(301 * var(--u)); }
+.feed-celebration-singer-two { left: calc(784 * var(--u)); top: calc(232 * var(--u)); width: calc(153 * var(--u)); height: calc(288 * var(--u)); }
 .feed-celebration-banai { left: calc(372 * var(--u)); top: calc(182 * var(--u)); width: calc(288 * var(--u)); height: calc(338 * var(--u)); }
 .feed-celebration ul.feed-celebration-names { position: absolute; left: calc(24 * var(--u)); top: calc(968 * var(--u)); width: calc(1032 * var(--u)); height: calc(92 * var(--u)); background: #060a2ef2; border-radius: calc(10 * var(--u)); box-shadow: 0 0 calc(22 * var(--u)) #1d4bffaa, inset 0 0 0 calc(2 * var(--u)) #6fc3ff88; font-family: var(--ny-condensed); font-size: calc(36 * var(--u)); line-height: 1; letter-spacing: .02em; text-transform: uppercase; }
 /* Each name is centred under its performer: five evenly spaced slots that the cast positions above follow; widths are tuned so the names look equally large. */
