@@ -53,7 +53,7 @@ import memeCoverAsset from "@/assets/nempo-ggs-meme-sampul-cium-ketek.jpg.asset.
 import memeCoverSceneAsset from "@/assets/nempo-ggs-meme-sampul-adegan.mp4.asset.json";
 import memeCoverVideoAsset from "@/assets/nempo-slide-18-video.mp4.asset.json";
 import memeAskAsset from "@/assets/nempo-ggs-meme-motor-catok.jpg.asset.json";
-import newYearBackground from "@/assets/newyear-neon-fireworks.jpg.asset.json";
+import newYearBackground from "@/assets/newyear-neon-fireworks-hd.jpg.asset.json";
 import newYearRadjata from "@/assets/newyear-radjata.png.asset.json";
 import newYearDuo from "@/assets/newyear-duo.png.asset.json";
 import newYearSinger from "@/assets/newyear-singer.png.asset.json";
@@ -1072,7 +1072,7 @@ function CelebrationSlide({ number }: { number: number }) {
   return (
     <article className="feed-frame" aria-label={`Slide ${number}: New Year GSC bersama RADJATA dan Saduli Ragap`}>
       <div className="feed-slide feed-celebration">
-        <img className="feed-bg" src={newYearBackground.url} alt="" width={1104} height={1472} fetchPriority="high" />
+        <img className="feed-bg" src={newYearBackground.url} alt="" width={2592} height={3456} fetchPriority="high" />
         <header className="feed-celebration-header">
           <SlideBrand />
           <img className="feed-celebration-gsc" src={newYearGscLogo.url} alt="Good Story Cafe" width={100} height={100} />

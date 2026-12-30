@@ -95,3 +95,4 @@
 - [x] Slide 29: hiasan kembang api tahun baru yang mewah di latar.
 - [x] Slide 29: tanggal "31 Desember 2026" di atas "Satu malam", sejajar dan sebanding dengan alamat.
 - [x] Slide 29: tanggal dan nama tempat/alamat diberi kotak emas.
+- [x] Slide 29: gambar unduhan dibuat setajam mungkin (teks dan foto).

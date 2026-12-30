@@ -1730,7 +1730,7 @@
 .feed-celebration-footer { position: absolute; top: calc(1226 * var(--u)); right: calc(72 * var(--u)); text-align: right; font-family: var(--font-brand); text-shadow: 0 calc(2 * var(--u)) calc(14 * var(--u)) var(--ny-night); }
 .feed-celebration-footer b { display: block; font-size: calc(31 * var(--u)); font-weight: 800; line-height: 1.1; text-transform: uppercase; }
 .feed-celebration .feed-celebration-footer p { font-size: calc(23 * var(--u)); font-weight: 500; line-height: 1.2; margin-top: calc(2 * var(--u)); }
-.feed-celebration-closing { position: absolute; top: calc(1226 * var(--u)); left: calc(72 * var(--u)); white-space: nowrap; text-shadow: 0 calc(2 * var(--u)) calc(16 * var(--u)) var(--ny-night), 0 0 calc(30 * var(--u)) var(--ny-night); }
+.feed-celebration-closing { position: absolute; top: calc(1226 * var(--u)); left: calc(72 * var(--u)); white-space: nowrap; }
 .feed-celebration-plate { display: grid; place-content: center; width: calc(400 * var(--u)); height: calc(94 * var(--u)); text-align: center; color: var(--ny-night); background: var(--ny-gold); border-radius: calc(16 * var(--u)); box-shadow: 0 0 calc(26 * var(--u)) #f3c86966; text-shadow: none; }
 .feed-celebration-closing time { margin-bottom: calc(16 * var(--u)); font-family: var(--font-brand); font-size: calc(38 * var(--u)); font-weight: 800; line-height: 1.1; text-transform: uppercase; }
 .feed-celebration-closing p { font-family: var(--font-script); font-size: calc(30 * var(--u)); line-height: 1.1; }
