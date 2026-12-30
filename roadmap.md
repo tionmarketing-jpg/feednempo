@@ -69,3 +69,5 @@
 - [x] Buat gambar unduhan slide 29.
 - [x] Slide 29: grup Saduli Ragap diganti gabungan sembilan foto kiriman (lima penari di depan, empat pemain berbatik di belakang).
 - [x] Slide 29: layar (papan reklame) dan foto pengisi dibesarkan, orangnya tampak keluar dari layar.
+- [x] Slide 29: foto Saduli tidak terpotong badannya (potongan diperiksa ulang).
+- [x] Slide 29: logo Saduli dihapus; nama pengisi rata: Saduli Ragap, Radjata, DJ Dityar, MC Aksal.
