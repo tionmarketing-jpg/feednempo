@@ -56,7 +56,8 @@ import gscHall from "@/assets/gsc_ruang_dalam.jpg.asset.json";
 import gscCrowd from "@/assets/gsc_ruang_kumpul.jpg.asset.json";
 import gscMusic from "@/assets/gsc_live_music.jpg.asset.json";
 import gscTerrace from "@/assets/gsc_teras.jpg.asset.json";
-import newYearVideo from "@/assets/nempo-slide-29-video-teks-hidup.mp4.asset.json";
+import newYearVideo from "@/assets/nempo-slide-29-video-preview.mp4.asset.json";
+import newYearVideoHd from "@/assets/nempo-slide-29-video-hd.mp4.asset.json";
 import memeAskAsset from "@/assets/nempo-ggs-meme-motor-catok.jpg.asset.json";
 import newYearBackground from "@/assets/newyear-neon-fireworks-hd.jpg.asset.json";
 import newYearRadjata from "@/assets/newyear-radjata.png.asset.json";
@@ -1174,7 +1175,7 @@ const deck: { title: string; content: ReactNode; video?: string }[] = [
     video: slide.videoDownload,
   })),
   { title: "Kalian Mau Treatment Apa?", content: <AskSlide number={MEME_FIRST_SLIDE + ggsMemes.length} /> },
-  { title: "New Year Celebration · GSC", content: <CelebrationSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 1} />, video: newYearVideo.url },
+  { title: "New Year Celebration · GSC", content: <CelebrationSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 1} />, video: newYearVideoHd.url },
   { title: "Lokasi Good Story Cafe", content: <LocationSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 2} /> },
 ];
 
