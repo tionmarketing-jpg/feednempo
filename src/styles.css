@@ -1700,13 +1700,14 @@
 .feed-celebration-heading strong { font-size: calc(34 * var(--u)); letter-spacing: .06em; }
 .feed-celebration-cast { position: absolute; left: calc(168 * var(--u)); top: calc(400 * var(--u)); width: calc(744 * var(--u)); height: calc(432 * var(--u)); pointer-events: none; }
 .feed-celebration-cast img { position: absolute; object-fit: contain; object-position: bottom; filter: drop-shadow(0 0 calc(12 * var(--u)) #1b0a55aa); }
-.feed-celebration-group { left: calc(0 * var(--u)); top: calc(56 * var(--u)); width: calc(270 * var(--u)); height: calc(207 * var(--u)); }
-.feed-celebration-mc { left: calc(486 * var(--u)); top: calc(37 * var(--u)); width: calc(140 * var(--u)); height: calc(395 * var(--u)); }
-.feed-celebration-dj { left: calc(528 * var(--u)); top: calc(99 * var(--u)); width: calc(172 * var(--u)); height: calc(333 * var(--u)); }
-.feed-celebration-duo { left: calc(188 * var(--u)); top: calc(169 * var(--u)); width: calc(219 * var(--u)); height: calc(263 * var(--u)); }
-.feed-celebration-singer { left: calc(566 * var(--u)); top: calc(101 * var(--u)); width: calc(184 * var(--u)); height: calc(331 * var(--u)); }
-.feed-celebration-dancers { left: calc(0 * var(--u)); top: calc(266 * var(--u)); width: calc(247 * var(--u)); height: calc(166 * var(--u)); }
-.feed-celebration-radjata { left: calc(352 * var(--u)); top: calc(21 * var(--u)); width: calc(201 * var(--u)); height: calc(411 * var(--u)); }
+.feed-celebration-group { left: calc(0 * var(--u)); top: calc(62 * var(--u)); width: calc(205 * var(--u)); height: calc(157 * var(--u)); }
+.feed-celebration-dj { left: calc(592 * var(--u)); top: calc(117 * var(--u)); width: calc(154 * var(--u)); height: calc(315 * var(--u)); }
+.feed-celebration-suit { left: calc(262 * var(--u)); top: calc(93 * var(--u)); width: calc(120 * var(--u)); height: calc(339 * var(--u)); }
+.feed-celebration-mc { left: calc(490 * var(--u)); top: calc(119 * var(--u)); width: calc(138 * var(--u)); height: calc(313 * var(--u)); }
+.feed-celebration-duo { left: calc(318 * var(--u)); top: calc(204 * var(--u)); width: calc(190 * var(--u)); height: calc(228 * var(--u)); }
+.feed-celebration-singer { left: calc(185 * var(--u)); top: calc(189 * var(--u)); width: calc(135 * var(--u)); height: calc(243 * var(--u)); }
+.feed-celebration-singer-two { left: calc(435 * var(--u)); top: calc(196 * var(--u)); width: calc(125 * var(--u)); height: calc(236 * var(--u)); }
+.feed-celebration-dancers { left: calc(0 * var(--u)); top: calc(298 * var(--u)); width: calc(200 * var(--u)); height: calc(134 * var(--u)); }
 .feed-celebration p.feed-celebration-strip { position: absolute; left: calc(168 * var(--u)); top: calc(832 * var(--u)); width: calc(744 * var(--u)); height: calc(46 * var(--u)); display: flex; align-items: center; justify-content: space-between; padding: 0 calc(34 * var(--u)); background: #060a2ef2; font-family: var(--font-brand); font-size: calc(19 * var(--u)); font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
 .feed-celebration-strip b { color: var(--ny-sky); }
 .feed-celebration-saduli { position: absolute; top: calc(1030 * var(--u)); left: calc(72 * var(--u)); display: flex; align-items: center; gap: calc(16 * var(--u)); white-space: nowrap; }

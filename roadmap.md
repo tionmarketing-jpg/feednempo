@@ -61,6 +61,8 @@
 - [x] Desain ulang slide 29 mengikuti contoh kiriman: kota neon malam, para pengisi di dalam papan reklame, judul di papan neon.
 - [x] Slide 29: foto pengisi tampil utuh (tidak terpotong), tim Radjata berdiri di samping Radjata.
 
+- [x] Slide 29: tim Radjata (5 orang dari foto kiriman) berkumpul di tengah; MC dan DJ Dityar pakai foto kiriman.
+
 # Migrasi dari GitHub
 - [x] Salin kode, slide, gambar unduhan, dan tes; tes lulus.
 - [x] Unggah ulang 36 gambar/video slide (src/assets) ke proyek ini.
