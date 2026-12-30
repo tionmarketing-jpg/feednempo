@@ -97,3 +97,4 @@
 - [x] Slide 29: tanggal dan nama tempat/alamat diberi kotak emas.
 - [x] Slide 29: gambar unduhan dibuat setajam mungkin (teks dan foto).
 - [x] Slide 29: versi video animasi (kembang api, tulisan New Year hidup, lampu disko hidup) dengan tombol unduh.
+- [x] Slide 29: teks tanggal dan nama tempat/alamat bergerak di video.

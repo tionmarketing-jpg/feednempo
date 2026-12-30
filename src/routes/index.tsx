@@ -52,7 +52,7 @@ import memeKeratinAsset from "@/assets/nempo-ggs-meme-keratin-cowok-pendek.jpg.a
 import memeCoverAsset from "@/assets/nempo-ggs-meme-sampul-cium-ketek.jpg.asset.json";
 import memeCoverSceneAsset from "@/assets/nempo-ggs-meme-sampul-adegan.mp4.asset.json";
 import memeCoverVideoAsset from "@/assets/nempo-slide-18-video.mp4.asset.json";
-import newYearVideo from "@/assets/nempo-slide-29-video.mp4.asset.json";
+import newYearVideo from "@/assets/nempo-slide-29-video-teks-hidup.mp4.asset.json";
 import memeAskAsset from "@/assets/nempo-ggs-meme-motor-catok.jpg.asset.json";
 import newYearBackground from "@/assets/newyear-neon-fireworks-hd.jpg.asset.json";
 import newYearRadjata from "@/assets/newyear-radjata.png.asset.json";
