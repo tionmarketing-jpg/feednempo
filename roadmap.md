@@ -91,4 +91,4 @@
 - [x] Slide 29: tulisan "Organized by nempo.id" dibesarkan supaya terbaca di HP.
 - [x] Slide 29: info reservasi digabung dengan alamat; kalimat penutup pindah ke kiri bawah.
 - [x] Slide 29: teks "Satu malam, sejuta cerita" dikecilkan sebanding dengan "Organized by nempo.id".
-- [x] Slide 29: jarak antar tulisan di bagian bawah dirapatkan.
+- [x] Slide 29: jarak "Satu malam" ke "Organized by" dirapatkan.
