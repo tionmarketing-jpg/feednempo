@@ -103,3 +103,4 @@
 - [x] Slide 30: video lokasi diganti kubus rubik 3D berputar otomatis, tanpa teks penjelasan, dengan header dan footer.
 - [x] Slide 29: video versi story (9:16, 2160x3840) dengan tombol "Video story".
 - [x] Slide 29: video story desain penuh 9:16, langit dan kota diteruskan sampai tepi, tanpa bagian buram.
+- [x] Slide 29: video story disusun ulang untuk layar HP, tulisan dibesarkan dan berada di area aman story.
