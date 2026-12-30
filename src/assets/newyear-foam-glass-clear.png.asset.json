@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "78d95a11-df5d-4e2d-b65a-a06a0b16e178",
-  "project_id": "962962b1-33f9-4b5c-9f81-ae488375821e",
-  "url": "/__l5e/assets-v1/78d95a11-df5d-4e2d-b65a-a06a0b16e178/newyear-foam-glass-clear.png",
-  "r2_key": "a/v1/962962b1-33f9-4b5c-9f81-ae488375821e/78d95a11-df5d-4e2d-b65a-a06a0b16e178/newyear-foam-glass-clear.png",
-  "original_filename": "newyear-foam-glass-clear.png",
-  "size": 1149122,
   "content_type": "image/png",
-  "created_at": "2026-12-30T04:03:15Z"
+  "created_at": "2026-12-30T04:03:15Z",
+  "original_filename": "newyear-foam-glass-clear.png",
+  "project_id": "ccf7be5e-951d-43f3-9268-4552af18c651",
+  "r2_key": "a/v1/ccf7be5e-951d-43f3-9268-4552af18c651/78d95a11-df5d-4e2d-b65a-a06a0b16e178/newyear-foam-glass-clear.png",
+  "size": 1149122,
+  "url": "/__l5e/assets-v1/78d95a11-df5d-4e2d-b65a-a06a0b16e178/newyear-foam-glass-clear.png",
+  "version": 1
 }
