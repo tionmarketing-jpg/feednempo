@@ -58,6 +58,7 @@ import locationVideo from "@/assets/nempo-slide-30-kubus-preview.mp4.asset.json"
 import locationVideoHd from "@/assets/nempo-slide-30-kubus-hd.mp4.asset.json";
 import newYearVideo from "@/assets/nempo-slide-29-video-preview.mp4.asset.json";
 import newYearVideoHd from "@/assets/nempo-slide-29-video-hd.mp4.asset.json";
+import newYearVideoStory from "@/assets/nempo-slide-29-video-story.mp4.asset.json";
 import memeAskAsset from "@/assets/nempo-ggs-meme-motor-catok.jpg.asset.json";
 import newYearBackground from "@/assets/newyear-neon-fireworks-hd.jpg.asset.json";
 import newYearRadjata from "@/assets/newyear-radjata.png.asset.json";
@@ -1150,7 +1151,7 @@ function LocationSlide({ number }: { number: number }) {
   );
 }
 
-const deck: { title: string; content: ReactNode; video?: string }[] = [
+const deck: { title: string; content: ReactNode; video?: string; /** 9:16 cut of the video for stories. */ story?: string }[] = [
   { title: "Tahun Baruan, Kamu ke Mana?", content: <NewYearSlide /> },
   { title: "Open Recruitment", content: <RecruitmentSlide /> },
   { title: "Minat Utama", content: <InterestSlide /> },
@@ -1170,7 +1171,7 @@ const deck: { title: string; content: ReactNode; video?: string }[] = [
     video: slide.videoDownload,
   })),
   { title: "Kalian Mau Treatment Apa?", content: <AskSlide number={MEME_FIRST_SLIDE + ggsMemes.length} /> },
-  { title: "New Year Celebration · GSC", content: <CelebrationSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 1} />, video: newYearVideoHd.url },
+  { title: "New Year Celebration · GSC", content: <CelebrationSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 1} />, video: newYearVideoHd.url, story: newYearVideoStory.url },
   { title: "Lokasi Good Story Cafe", content: <LocationSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 2} />, video: locationVideoHd.url },
 ];
 
@@ -1193,6 +1194,7 @@ export function Index({ selectedSlide = 1, onSelect }: { selectedSlide?: number;
   }, [current]);
   const ready = image?.slide === current;
   const videoUrl = deck[current - 1]?.video;
+  const storyUrl = deck[current - 1]?.story;
   const [saveUrl, setSaveUrl] = useState<string | null>(null);
     return (
     <main className="feed-viewer">
@@ -1209,6 +1211,7 @@ export function Index({ selectedSlide = 1, onSelect }: { selectedSlide?: number;
           });
         }}>{ready ? "Download" : "Menyiapkan…"}</button>
         {videoUrl ? <a className="feed-download" href={videoUrl} download={`nempo-slide-${current}.mp4`}>Download video</a> : null}
+        {storyUrl ? <a className="feed-download" href={storyUrl} download={`nempo-slide-${current}-story.mp4`}>Video story</a> : null}
       </nav>
       <section ref={stage} className="feed-stage" onTouchStart={(event) => {
         const start = event.touches[0];

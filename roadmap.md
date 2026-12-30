@@ -101,3 +101,4 @@
 - [x] Slide 29: video unduhan resolusi tinggi 2160x2880 dipasang.
 - [x] Slide 30: lokasi Good Story Cafe dari foto asli (10 foto + 6 tambahan), dengan video dan tombol unduh.
 - [x] Slide 30: video lokasi diganti kubus rubik 3D berputar otomatis, tanpa teks penjelasan, dengan header dan footer.
+- [x] Slide 29: video versi story (9:16, 2160x3840) dengan tombol "Video story".

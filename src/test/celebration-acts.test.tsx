@@ -22,4 +22,14 @@ describe("New Year slide performers", () => {
     expect(src).not.toBe(newYearVideoHd.url);
     expect(link.getAttribute("download")).toBe("nempo-slide-29.mp4");
   });
+
+  it("offers a separate story-format video on the New Year slide only", () => {
+    const { unmount } = render(<Index selectedSlide={29} />);
+    const link = screen.getByRole("link", { name: "Video story" });
+    expect(link.getAttribute("href")).toMatch(/story\.mp4$/);
+    expect(link.getAttribute("download")).toBe("nempo-slide-29-story.mp4");
+    unmount();
+    render(<Index selectedSlide={30} />);
+    expect(screen.queryByRole("link", { name: "Video story" })).toBeNull();
+  });
 });
