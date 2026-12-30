@@ -63,7 +63,7 @@ import newYearSingerTwo from "@/assets/newyear-singer-two.png.asset.json";
 import newYearRadjataLogo from "@/assets/newyear-radjata-wordmark.png.asset.json";
 import newYearBanai from "@/assets/newyear-banai.png.asset.json";
 import newYearBanaiLogo from "@/assets/newyear-banai-wordmark.png.asset.json";
-import newYearSaduliTulisan from "@/assets/newyear-saduli-wordmark.png.asset.json";
+import newYearSaduliTulisan from "@/assets/newyear-saduli-huruf.png.asset.json";
 import newYearDityarLogo from "@/assets/newyear-dityar-wordmark.png.asset.json";
 import newYearSaduli from "@/assets/newyear-saduli-sembilan.png.asset.json";
 import newYearGscLogo from "@/assets/newyear-gsc-logo.jpg.asset.json";
@@ -1085,7 +1085,7 @@ function CelebrationSlide({ number }: { number: number }) {
           <img className="feed-celebration-singer-two" src={newYearSingerTwo.url} alt="Penyanyi tim Radjata duduk menyamping di stool" width={535} height={1010} />
         </div>
         <ul className="feed-celebration-names" aria-label="Pengisi acara">
-          <li><img src={newYearSaduliTulisan.url} alt={e.group} width={1196} height={227} /></li>
+          <li><img src={newYearSaduliTulisan.url} alt={e.group} width={806} height={155} /></li>
           <li><img src={newYearRadjataLogo.url} alt={e.band} width={814} height={123} /></li>
           <li><img src={newYearBanaiLogo.url} alt={e.guest} width={922} height={325} /></li>
           <li>{e.mc}</li>
