@@ -59,6 +59,7 @@
 - [x] Kepala slide sama dengan slide lain (Creative Company); Saduli Ragap digabung ke barisan pengisi di atas.
 - [x] Ganti foto Saduli di barisan atas dengan grup pembawa kendang dari poster Bajidoran DJ (Instagram nempo.id).
 - [x] Desain ulang slide 29 mengikuti contoh kiriman: kota neon malam, para pengisi di dalam papan reklame, judul di papan neon.
+- [x] Slide 29: foto pengisi tampil utuh (tidak terpotong), tim Radjata berdiri di samping Radjata.
 
 # Migrasi dari GitHub
 - [x] Salin kode, slide, gambar unduhan, dan tes; tes lulus.
