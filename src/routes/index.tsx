@@ -1096,9 +1096,8 @@ function CelebrationSlide({ number }: { number: number }) {
         </ul>
         <p className="feed-celebration-tagline"><span>One Night</span><b>{e.title} {e.year}</b><span>A New Chapter</span></p>
         <ul className="feed-celebration-perks"><li>Live Performance</li><li>Bajidoran</li><li>DJ Set</li></ul>
-        <div className="feed-celebration-contact"><small>Info & reservasi</small><b>{e.contact}</b></div>
-        <footer className="feed-celebration-footer"><b>@ {e.venue}</b><p>{e.address}</p></footer>
-        <div className="feed-celebration-closing"><p>{e.closing[0]}<br />{e.closing[1]}</p><small>Organized by <b>{e.organizer}</b></small></div>
+        <footer className="feed-celebration-footer"><b>@ {e.venue}</b><p>{e.address}</p><div className="feed-celebration-contact"><small>Info & reservasi</small><strong>{e.contact}</strong></div></footer>
+        <div className="feed-celebration-closing"><p>{e.closing[0]} {e.closing[1]}</p><small>Organized by <b>{e.organizer}</b></small></div>
       </div>
     </article>
   );
