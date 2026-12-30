@@ -1711,11 +1711,12 @@
 /* Each name is centred under its performer: the left values follow the cast positions above. */
 .feed-celebration-names li { position: absolute; top: 50%; transform: translate(-50%, -50%); white-space: nowrap; }
 .feed-celebration-names img { display: block; max-width: none; height: auto; }
-.feed-celebration-names li:nth-child(1) { left: calc(184 * var(--u)); }
+.feed-celebration-names li:nth-child(1) { left: calc(164 * var(--u)); }
 .feed-celebration-names li:nth-child(2) { left: calc(458 * var(--u)); }
 .feed-celebration-names li:nth-child(3) { left: calc(696 * var(--u)); }
 .feed-celebration-names li:nth-child(4) { left: calc(823 * var(--u)); }
 .feed-celebration-names li:nth-child(5) { left: calc(962 * var(--u)); }
+.feed-celebration-names li:nth-child(1) img { width: calc(264 * var(--u)); }
 .feed-celebration-names li:nth-child(2) img { width: calc(268 * var(--u)); }
 .feed-celebration-names li:nth-child(3) img { width: calc(100 * var(--u)); }
 .feed-celebration-names li:nth-child(5) img { width: calc(116 * var(--u)); }
