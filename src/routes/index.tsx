@@ -53,7 +53,7 @@ import memeCoverAsset from "@/assets/nempo-ggs-meme-sampul-cium-ketek.jpg.asset.
 import memeCoverSceneAsset from "@/assets/nempo-ggs-meme-sampul-adegan.mp4.asset.json";
 import memeCoverVideoAsset from "@/assets/nempo-slide-18-video.mp4.asset.json";
 import memeAskAsset from "@/assets/nempo-ggs-meme-motor-catok.jpg.asset.json";
-import newYearBackground from "@/assets/newyear-celebration.jpg.asset.json";
+import newYearBackground from "@/assets/newyear-neon-city.jpg.asset.json";
 import newYearRadjata from "@/assets/newyear-radjata.png.asset.json";
 import newYearDuo from "@/assets/newyear-duo.png.asset.json";
 import newYearSinger from "@/assets/newyear-singer.png.asset.json";
@@ -1067,7 +1067,8 @@ function CelebrationSlide({ number }: { number: number }) {
           <SlideBrand />
           <img className="feed-celebration-gsc" src={newYearGscLogo.url} alt="Good Story Cafe" width={100} height={100} />
         </header>
-        <div className="feed-celebration-heading"><p>ONE NIGHT. A NEW CHAPTER.</p><h2>{e.title}<span>{e.subtitle}</span></h2><strong>{e.year}</strong></div>
+        <ul className="feed-celebration-acts"><li><small>Live on stage</small></li><li>{e.mc}</li><li>{e.dj}</li><li>{e.group}</li></ul>
+        <div className="feed-celebration-heading"><h2>{e.title}</h2><p>{e.subtitle} <strong>{e.year}</strong></p></div>
         <div className="feed-celebration-cast">
           <img className="feed-celebration-group" src={newYearSaduli.url} alt="Para pengisi Saduli Ragap tertawa sambil memanggul kendang" width={1439} height={1102} />
           <img className="feed-celebration-mc" src={newYearMc.url} alt="MC mengenakan setelan krem" width={552} height={1559} />
@@ -1077,9 +1078,12 @@ function CelebrationSlide({ number }: { number: number }) {
           <img className="feed-celebration-dancers" src={newYearPenari.url} alt="Tiga penari Bajidor Saduli Ragap berkebaya ungu sedang tertawa" width={691} height={464} />
           <img className="feed-celebration-radjata" src={newYearRadjata.url} alt="RADJATA memakai jaket hitam dan kacamata" width={516} height={1055} />
         </div>
-        <div className="feed-celebration-lineup"><span>{e.mc}</span><i>✦</i><span>{e.dj}</span><i>✦</i><span>Live Performance</span></div>
-        <section className="feed-celebration-saduli"><div><small>BAJIDORAN & LIVE ENTERTAINMENT</small><h3>{e.group}</h3><p>Kendang Jaipong · Penari Bajidor · DJ Set</p></div><img className="feed-celebration-saduli-logo" src={newYearSaduliLogo.url} alt="Saduli Ragap Entertainment" width={1596} height={1211} /></section>
-        <footer className="feed-celebration-footer"><b>{e.venue}</b><p>{e.address}</p><span>Info & reservasi · {e.contact}</span><small>@nempo.id</small></footer>
+        <p className="feed-celebration-strip"><span>One Night</span><b>{e.title} {e.year}</b><span>A New Chapter</span></p>
+        <section className="feed-celebration-saduli"><img className="feed-celebration-saduli-logo" src={newYearSaduliLogo.url} alt="Saduli Ragap Entertainment" width={1596} height={1211} /><div><small>Bajidoran & Live Entertainment</small><h3>{e.group}</h3><p>Kendang Jaipong · Penari Bajidor · DJ Set</p></div></section>
+        <ul className="feed-celebration-perks"><li>Live Performance</li><li>Bajidoran</li><li>DJ Set</li></ul>
+        <div className="feed-celebration-contact"><small>Info & reservasi</small><b>{e.contact}</b></div>
+        <footer className="feed-celebration-footer"><b>@ {e.venue}</b><p>{e.address}</p></footer>
+        <small className="feed-celebration-handle">@nempo.id</small>
       </div>
     </article>
   );
