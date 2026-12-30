@@ -59,7 +59,7 @@ import newYearDuo from "@/assets/newyear-duo.png.asset.json";
 import newYearSinger from "@/assets/newyear-singer.png.asset.json";
 import newYearMc from "@/assets/newyear-mc.png.asset.json";
 import newYearDj from "@/assets/newyear-dj.png.asset.json";
-import newYearSaduli from "@/assets/newyear-saduli.png.asset.json";
+import newYearSaduli from "@/assets/newyear-saduli-kendang.png.asset.json";
 import newYearRadjataLogo from "@/assets/newyear-radjata-logo.png.asset.json";
 import newYearSaduliLogo from "@/assets/newyear-saduli-logo.png.asset.json";
 import newYearGscLogo from "@/assets/newyear-gsc-logo.jpg.asset.json";
@@ -1069,7 +1069,7 @@ function CelebrationSlide({ number }: { number: number }) {
         </header>
         <div className="feed-celebration-heading"><p>ONE NIGHT. A NEW CHAPTER.</p><h2>{e.title}<span>{e.subtitle}</span></h2><strong>{e.year}</strong></div>
         <div className="feed-celebration-cast">
-          <img className="feed-celebration-group" src={newYearSaduli.url} alt="Para pengisi Saduli Ragap berbusana adat Sunda" width={1068} height={1529} />
+          <img className="feed-celebration-group" src={newYearSaduli.url} alt="Para pengisi Saduli Ragap tertawa sambil memanggul kendang" width={1439} height={1102} />
           <img className="feed-celebration-mc" src={newYearMc.url} alt="MC mengenakan setelan krem" width={552} height={1559} />
           <img className="feed-celebration-dj" src={newYearDj.url} alt="DJ Dityar dari poster referensi" width={540} height={1046} />
           <img className="feed-celebration-duo" src={newYearDuo.url} alt="Dua talent dengan setelan hitam" width={798} height={959} />
