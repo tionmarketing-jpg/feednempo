@@ -88,3 +88,4 @@
 - [x] Slide 29: teks New Year di tengah awan, tidak mengenai tepi bentuknya.
 - [x] Slide 29: kalimat penutup dan "Organized by nempo.id" di bagian bawah.
 - [x] Slide 29: jarak nama tempat dan alamat dirapatkan.
+- [x] Slide 29: tulisan "Organized by nempo.id" dibesarkan supaya terbaca di HP.
