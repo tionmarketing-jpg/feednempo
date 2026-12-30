@@ -83,4 +83,4 @@
 - [x] Slide 29: ukuran nama pengisi disamakan, posisi orang dan nama seimbang.
 - [x] Slide 29: pria berjas krem tim Radjata diturunkan dan ditengahkan.
 - [x] Slide 29: Saduli digeser ke kiri dekat MC supaya Banai tidak terhimpit.
-- [x] Slide 29: tangan penari Saduli berada di belakang lengan MC.
+- [x] Slide 29: MC di belakang grup Saduli (sama seperti DJ di belakang Radjata), tangan penari di depan.
