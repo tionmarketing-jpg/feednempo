@@ -61,7 +61,6 @@ import newYearMc from "@/assets/newyear-mc.png.asset.json";
 import newYearDj from "@/assets/newyear-dj.png.asset.json";
 import newYearSaduli from "@/assets/newyear-saduli-kendang.png.asset.json";
 import newYearPenari from "@/assets/newyear-saduli-penari.png.asset.json";
-import newYearRadjataLogo from "@/assets/newyear-radjata-logo.png.asset.json";
 import newYearSaduliLogo from "@/assets/newyear-saduli-logo.png.asset.json";
 import newYearGscLogo from "@/assets/newyear-gsc-logo.jpg.asset.json";
 const kopdarBackgroundUrl = "/nempo-kopdar-pastel-bg.jpg";
@@ -1078,7 +1077,6 @@ function CelebrationSlide({ number }: { number: number }) {
           <img className="feed-celebration-dancers" src={newYearPenari.url} alt="Tiga penari Bajidor Saduli Ragap berkebaya ungu sedang tertawa" width={691} height={464} />
           <img className="feed-celebration-radjata" src={newYearRadjata.url} alt="RADJATA memakai jaket hitam dan kacamata" width={516} height={1055} />
         </div>
-        <div className="feed-celebration-radjata-name"><small>SPECIAL PERFORMANCE</small><img src={newYearRadjataLogo.url} alt="RADJATA" width={808} height={115} /></div>
         <div className="feed-celebration-lineup"><span>{e.mc}</span><i>✦</i><span>{e.dj}</span><i>✦</i><span>Live Performance</span></div>
         <section className="feed-celebration-saduli"><div><small>BAJIDORAN & LIVE ENTERTAINMENT</small><h3>{e.group}</h3><p>Kendang Jaipong · Penari Bajidor · DJ Set</p></div><img className="feed-celebration-saduli-logo" src={newYearSaduliLogo.url} alt="Saduli Ragap Entertainment" width={1596} height={1211} /></section>
         <footer className="feed-celebration-footer"><b>{e.venue}</b><p>{e.address}</p><span>Info & reservasi · {e.contact}</span><small>@nempo.id</small></footer>
