@@ -86,3 +86,5 @@
 - [x] Slide 29: MC di belakang grup Saduli (sama seperti DJ di belakang Radjata), tangan penari di depan.
 - [x] Slide 29: tinggi tim Radjata disamakan dengan grup Saduli.
 - [x] Slide 29: teks New Year di tengah awan, tidak mengenai tepi bentuknya.
+- [x] Slide 29: kalimat penutup dan "Organized by nempo.id" di bagian bawah.
+- [x] Slide 29: jarak nama tempat dan alamat dirapatkan.

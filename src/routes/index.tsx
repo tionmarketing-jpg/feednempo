@@ -1062,6 +1062,8 @@ const newYearEvent = {
   venue: "Good Story Cafe",
   address: "Jl. Sudirman Copong No. 11 · Garut",
   contact: "08211612930",
+  closing: ["Satu malam,", "sejuta cerita"],
+  organizer: "nempo.id",
 };
 
 function CelebrationSlide({ number }: { number: number }) {
@@ -1096,7 +1098,7 @@ function CelebrationSlide({ number }: { number: number }) {
         <ul className="feed-celebration-perks"><li>Live Performance</li><li>Bajidoran</li><li>DJ Set</li></ul>
         <div className="feed-celebration-contact"><small>Info & reservasi</small><b>{e.contact}</b></div>
         <footer className="feed-celebration-footer"><b>@ {e.venue}</b><p>{e.address}</p></footer>
-        <small className="feed-celebration-handle">@nempo.id</small>
+        <div className="feed-celebration-closing"><p>{e.closing[0]}<br />{e.closing[1]}</p><small>Organized by <b>{e.organizer}</b></small></div>
       </div>
     </article>
   );
