@@ -52,6 +52,10 @@ import memeKeratinAsset from "@/assets/nempo-ggs-meme-keratin-cowok-pendek.jpg.a
 import memeCoverAsset from "@/assets/nempo-ggs-meme-sampul-cium-ketek.jpg.asset.json";
 import memeCoverSceneAsset from "@/assets/nempo-ggs-meme-sampul-adegan.mp4.asset.json";
 import memeCoverVideoAsset from "@/assets/nempo-slide-18-video.mp4.asset.json";
+import gscHall from "@/assets/gsc_ruang_dalam.jpg.asset.json";
+import gscCrowd from "@/assets/gsc_ruang_kumpul.jpg.asset.json";
+import gscMusic from "@/assets/gsc_live_music.jpg.asset.json";
+import gscTerrace from "@/assets/gsc_teras.jpg.asset.json";
 import newYearVideo from "@/assets/nempo-slide-29-video-teks-hidup.mp4.asset.json";
 import memeAskAsset from "@/assets/nempo-ggs-meme-motor-catok.jpg.asset.json";
 import newYearBackground from "@/assets/newyear-neon-fireworks-hd.jpg.asset.json";
@@ -1068,8 +1072,8 @@ const newYearEvent = {
   organizer: "nempo.id",
 };
 
-function CelebrationSlide({ number }: { number: number }) {
-  const e = newYearEvent;
+/** Animated version of a slide, laid over the still so reduced motion and failed playback keep the design. */
+function SlideVideo({ src }: { src: string }) {
   const video = useRef<HTMLVideoElement | null>(null);
   useEffect(() => {
     const start = async () => {
@@ -1081,6 +1085,11 @@ function CelebrationSlide({ number }: { number: number }) {
     };
     void start();
   }, []);
+  return <video ref={video} className="feed-celebration-video" src={src} width={1080} height={1440} autoPlay muted loop playsInline preload="auto" aria-hidden="true" tabIndex={-1} />;
+}
+
+function CelebrationSlide({ number }: { number: number }) {
+  const e = newYearEvent;
   return (
     <article className="feed-frame" aria-label={`Slide ${number}: New Year GSC bersama RADJATA dan Saduli Ragap`}>
       <div className="feed-slide feed-celebration">
@@ -1111,7 +1120,35 @@ function CelebrationSlide({ number }: { number: number }) {
         <ul className="feed-celebration-perks"><li>Live Performance</li><li>Bajidoran</li><li>DJ Set</li></ul>
         <footer className="feed-celebration-footer"><div className="feed-celebration-plate"><b>@ {e.venue}</b><p>{e.address}</p></div><div className="feed-celebration-contact"><small>Info & reservasi</small><strong>{e.contact}</strong></div></footer>
         <div className="feed-celebration-closing"><time className="feed-celebration-plate" dateTime="2026-12-31">{e.date}</time><p>{e.closing[0]} {e.closing[1]}</p><small>Organized by <b>{e.organizer}</b></small></div>
-        <video ref={video} className="feed-celebration-video" src={newYearVideo.url} width={1080} height={1440} autoPlay muted loop playsInline preload="auto" aria-hidden="true" tabIndex={-1} />
+        <SlideVideo src={newYearVideo.url} />
+      </div>
+    </article>
+  );
+}
+
+const locationPhotos = [
+  { src: gscTerrace.url, label: "Teras", alt: "Teras Good Story Cafe dengan meja bundar dan lampu hangat" },
+  { src: gscCrowd.url, label: "Ruang kumpul", alt: "Pengunjung duduk ramai di ruang sofa Good Story Cafe" },
+  { src: gscMusic.url, label: "Live music", alt: "Penyanyi tampil di panggung Good Story Cafe" },
+];
+
+function LocationSlide({ number }: { number: number }) {
+  const e = newYearEvent;
+  return (
+    <article className="feed-frame" aria-label={`Slide ${number}: Lokasi ${e.venue}`}>
+      <div className="feed-slide feed-celebration feed-location">
+        <img className="feed-bg" src={gscHall.url} alt="Ruang dalam Good Story Cafe dengan atap melengkung dan tanaman rambat" width={1280} height={1707} fetchPriority="high" />
+        <header className="feed-celebration-header">
+          <SlideBrand />
+          <img className="feed-celebration-gsc" src={newYearGscLogo.url} alt="Good Story Cafe" width={100} height={100} />
+        </header>
+        <div className="feed-location-heading"><p>Lokasi {e.title} {e.subtitle} {e.year}</p><h2>{e.venue}</h2></div>
+        <ul className="feed-location-photos">{locationPhotos.map((photo) => <li key={photo.label}><img src={photo.src} alt={photo.alt} width={800} height={860} /><span>{photo.label}</span></li>)}</ul>
+        <div className="feed-location-info">
+          <time className="feed-celebration-plate" dateTime="2026-12-31">{e.date}</time>
+          <div className="feed-celebration-plate"><b>@ {e.venue}</b><p>{e.address}</p></div>
+        </div>
+        <p className="feed-location-contact">Info & reservasi <strong>{e.contact}</strong></p>
       </div>
     </article>
   );
@@ -1138,6 +1175,7 @@ const deck: { title: string; content: ReactNode; video?: string }[] = [
   })),
   { title: "Kalian Mau Treatment Apa?", content: <AskSlide number={MEME_FIRST_SLIDE + ggsMemes.length} /> },
   { title: "New Year Celebration · GSC", content: <CelebrationSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 1} />, video: newYearVideo.url },
+  { title: "Lokasi Good Story Cafe", content: <LocationSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 2} /> },
 ];
 
 function FeedPage() {

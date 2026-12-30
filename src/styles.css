@@ -1738,3 +1738,19 @@
 .feed-celebration-closing p { font-family: var(--font-script); font-size: calc(30 * var(--u)); line-height: 1.1; }
 .feed-celebration-closing small { display: block; margin-top: calc(4 * var(--u)); line-height: 1.1; font-family: var(--font-brand); font-size: calc(27 * var(--u)); font-weight: 600; letter-spacing: .02em; }
 .feed-celebration-closing b { font-weight: 800; color: var(--ny-sky); }
+.feed-location .feed-bg { transform: none; }
+.feed-location::after { background: linear-gradient(#060a2ed9, #060a2e33 24%, transparent 32%, #060a2ea6 47%, #060a2ef2 78%); }
+.feed-location-heading { position: absolute; top: calc(668 * var(--u)); left: calc(72 * var(--u)); right: calc(72 * var(--u)); text-align: center; text-shadow: 0 calc(3 * var(--u)) calc(24 * var(--u)) var(--ny-night); }
+.feed-location-heading p { font-family: var(--font-brand); font-size: calc(28 * var(--u)); font-weight: 700; letter-spacing: .08em; }
+.feed-location-heading h2 { font-family: var(--font-script); font-size: calc(104 * var(--u)); font-weight: 400; line-height: 1.25; }
+.feed-celebration ul.feed-location-photos { position: absolute; top: calc(896 * var(--u)); left: calc(72 * var(--u)); right: calc(72 * var(--u)); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: calc(18 * var(--u)); }
+.feed-location-photos li { position: relative; height: calc(280 * var(--u)); overflow: hidden; border-radius: calc(16 * var(--u)); box-shadow: 0 0 0 calc(3 * var(--u)) #f3c869; }
+.feed-location-photos img { width: 100%; height: 100%; object-fit: cover; }
+.feed-location-photos span { position: absolute; inset: auto 0 0; padding: calc(34 * var(--u)) 0 calc(12 * var(--u)); text-align: center; font-family: var(--ny-condensed); font-size: calc(36 * var(--u)); line-height: 1; letter-spacing: .03em; background: linear-gradient(transparent, #060a2ee6 70%); }
+.feed-location-info { position: absolute; top: calc(1212 * var(--u)); left: calc(72 * var(--u)); right: calc(72 * var(--u)); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: calc(18 * var(--u)); font-family: var(--font-brand); }
+.feed-location-info .feed-celebration-plate { width: 100%; }
+.feed-location-info time { font-size: calc(38 * var(--u)); font-weight: 800; text-transform: uppercase; }
+.feed-location-info b { font-size: calc(31 * var(--u)); font-weight: 800; line-height: 1.1; text-transform: uppercase; }
+.feed-location-info p { font-size: calc(23 * var(--u)); font-weight: 500; line-height: 1.2; }
+.feed-celebration p.feed-location-contact { position: absolute; top: calc(1322 * var(--u)); left: 0; right: 0; text-align: center; font-family: var(--font-brand); font-size: calc(26 * var(--u)); font-weight: 600; }
+.feed-location-contact strong { margin-left: calc(12 * var(--u)); font-family: var(--ny-condensed); font-size: calc(46 * var(--u)); font-weight: 400; letter-spacing: .03em; vertical-align: -.1em; }
