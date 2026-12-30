@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "1f183b38-ab5e-460b-b8a9-dfbbba98f33e",
-  "project_id": "2116384c-f37c-475b-9927-5eb88668fea3",
-  "url": "/__l5e/assets-v1/1f183b38-ab5e-460b-b8a9-dfbbba98f33e/nempo-ggs-promo-foto-besar-bg.jpg",
-  "r2_key": "a/v1/2116384c-f37c-475b-9927-5eb88668fea3/1f183b38-ab5e-460b-b8a9-dfbbba98f33e/nempo-ggs-promo-foto-besar-bg.jpg",
-  "original_filename": "nempo-ggs-promo-foto-besar-bg.jpg",
-  "size": 745568,
   "content_type": "image/jpeg",
-  "created_at": "2026-12-29T17:23:47Z"
+  "created_at": "2026-12-29T17:23:47Z",
+  "original_filename": "nempo-ggs-promo-foto-besar-bg.jpg",
+  "project_id": "962962b1-33f9-4b5c-9f81-ae488375821e",
+  "r2_key": "a/v1/962962b1-33f9-4b5c-9f81-ae488375821e/1f183b38-ab5e-460b-b8a9-dfbbba98f33e/nempo-ggs-promo-foto-besar-bg.jpg",
+  "size": 745568,
+  "url": "/__l5e/assets-v1/1f183b38-ab5e-460b-b8a9-dfbbba98f33e/nempo-ggs-promo-foto-besar-bg.jpg",
+  "version": 1
 }

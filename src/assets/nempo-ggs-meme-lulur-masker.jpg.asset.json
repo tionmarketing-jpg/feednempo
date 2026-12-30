@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "9d1843cd-57c3-4d09-bb74-1325e1f9325e",
-  "project_id": "2116384c-f37c-475b-9927-5eb88668fea3",
-  "url": "/__l5e/assets-v1/9d1843cd-57c3-4d09-bb74-1325e1f9325e/nempo-ggs-meme-lulur-masker.jpg",
-  "r2_key": "a/v1/2116384c-f37c-475b-9927-5eb88668fea3/9d1843cd-57c3-4d09-bb74-1325e1f9325e/nempo-ggs-meme-lulur-masker.jpg",
-  "original_filename": "nempo-ggs-meme-lulur-masker.jpg",
-  "size": 430535,
   "content_type": "image/jpeg",
-  "created_at": "2026-12-29T17:23:47Z"
+  "created_at": "2026-12-29T17:23:47Z",
+  "original_filename": "nempo-ggs-meme-lulur-masker.jpg",
+  "project_id": "962962b1-33f9-4b5c-9f81-ae488375821e",
+  "r2_key": "a/v1/962962b1-33f9-4b5c-9f81-ae488375821e/9d1843cd-57c3-4d09-bb74-1325e1f9325e/nempo-ggs-meme-lulur-masker.jpg",
+  "size": 430535,
+  "url": "/__l5e/assets-v1/9d1843cd-57c3-4d09-bb74-1325e1f9325e/nempo-ggs-meme-lulur-masker.jpg",
+  "version": 1
 }
