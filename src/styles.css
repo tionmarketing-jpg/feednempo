@@ -1685,45 +1685,44 @@
   }
 }
 
-/* New Year event only: neon night city with the acts standing inside toasting glasses. Positions follow the background image. */
+/* New Year event only: neon night city with the acts standing inside foam-topped glasses on a neon bar counter. Positions follow the background image. */
 .feed-celebration { --ny-blue: #1d4bff; --ny-sky: #6fc3ff; --ny-pink: #ff4fb4; --ny-cream: #ffffff; --ny-night: #060a2e; --ny-condensed: "Bebas Neue", "Outfit", sans-serif; color: var(--ny-cream); background: var(--ny-night); }
 .feed-celebration p, .feed-celebration h2, .feed-celebration h3, .feed-celebration ul { margin: 0; padding: 0; list-style: none; }
 .feed-celebration::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(#060a2ecc, transparent 24%, transparent 66%, #060a2ed9 92%); }
 .feed-celebration > :not(.feed-bg) { z-index: 1; }
 .feed-celebration-header { position: absolute; inset: calc(80 * var(--u)) calc(72 * var(--u)) auto; display: flex; align-items: center; justify-content: space-between; }
 .feed-celebration-gsc { width: calc(104 * var(--u)); height: calc(96 * var(--u)); object-fit: contain; border-radius: calc(16 * var(--u)); }
-.feed-celebration-acts { position: absolute; top: calc(1086 * var(--u)); left: calc(72 * var(--u)); font-family: var(--ny-condensed); font-size: calc(40 * var(--u)); line-height: 1.02; letter-spacing: .02em; text-transform: uppercase; color: var(--ny-cream); text-shadow: 0 calc(2 * var(--u)) calc(14 * var(--u)) var(--ny-night); }
+.feed-celebration-acts { position: absolute; top: calc(1248 * var(--u)); left: calc(72 * var(--u)); font-family: var(--ny-condensed); font-size: calc(34 * var(--u)); line-height: 1.02; letter-spacing: .02em; text-transform: uppercase; color: var(--ny-cream); text-shadow: 0 calc(2 * var(--u)) calc(14 * var(--u)) var(--ny-night); }
 .feed-celebration-acts small { color: var(--ny-sky); display: block; margin-bottom: calc(8 * var(--u)); font-family: var(--font-brand); font-size: calc(18 * var(--u)); font-weight: 700; letter-spacing: .14em; }
 .feed-celebration-heading { position: absolute; top: calc(170 * var(--u)); left: calc(300 * var(--u)); width: calc(480 * var(--u)); height: calc(216 * var(--u)); display: grid; place-content: center; text-align: center; color: var(--ny-blue); transform: rotate(-4deg); }
 .feed-celebration-heading h2 { font-family: var(--font-script); font-weight: 400; font-size: calc(86 * var(--u)); line-height: 1.1; text-shadow: 0 0 calc(10 * var(--u)) #ffffff, 0 0 calc(22 * var(--u)) #8fd0ff; }
 .feed-celebration-heading p { font-family: var(--font-brand); font-weight: 800; font-size: calc(30 * var(--u)); letter-spacing: .12em; text-transform: uppercase; }
 .feed-celebration-heading strong { font-size: calc(41 * var(--u)); letter-spacing: .06em; }
-.feed-celebration-cast { position: absolute; left: 0; top: calc(420 * var(--u)); width: calc(1080 * var(--u)); height: calc(553 * var(--u)); pointer-events: none; }
+.feed-celebration-cast { position: absolute; left: 0; top: calc(420 * var(--u)); width: calc(1080 * var(--u)); height: calc(716 * var(--u)); pointer-events: none; }
 .feed-celebration-cast img { position: absolute; object-fit: contain; object-position: bottom; }
 /* Each act stands inside its own toast glass; --gw is the glass width on the 1080 canvas and --g is 1% of it. */
-.feed-celebration-glass { --g: calc(var(--gw) * var(--u) / 100); position: absolute; bottom: 0; width: calc(100 * var(--g)); height: calc(134.9 * var(--g)); transform-origin: 50% 100%; }
-.feed-celebration-pour { position: absolute; left: calc(3.8 * var(--g)); top: calc(3.2 * var(--g)); width: calc(91.8 * var(--g)); height: calc(86.3 * var(--g)); border-radius: 12.5% 12.5% 50% 50% / 51% 51% 49% 49%; background: radial-gradient(ellipse at 50% 35%, #8fd0ff3d, #1d1a7a8c 75%); box-shadow: 0 0 calc(28 * var(--g) / 4) #6fc3ff55; }
+.feed-celebration-glass { --g: calc(var(--gw) * var(--u) / 100); position: absolute; bottom: 0; width: calc(100 * var(--g)); height: calc(141.1 * var(--g)); }
+.feed-celebration-pour { position: absolute; left: calc(3.8 * var(--g)); top: calc(9.3 * var(--g)); width: calc(91.8 * var(--g)); height: calc(86.3 * var(--g)); border-radius: 12.5% 12.5% 50% 50% / 51% 51% 49% 49%; background: linear-gradient(transparent 14%, #ffc24a38 20%, #e08a1466); }
 .feed-celebration-pour img { filter: drop-shadow(0 0 calc(2 * var(--g)) #0a0640cc); }
 .feed-celebration-cast .feed-celebration-shell { inset: 0; width: 100%; height: 100%; object-fit: fill; }
-.feed-celebration-glass-saduli { --gw: 400; left: calc(146 * var(--u)); transform: rotate(6deg); z-index: 1; }
-.feed-celebration-glass-radjata { --gw: 400; left: calc(534 * var(--u)); transform: rotate(-6deg); z-index: 1; }
-.feed-celebration-clink { position: absolute; z-index: 2; left: calc(440 * var(--u)); top: calc(-66 * var(--u)); width: calc(200 * var(--u)); height: calc(200 * var(--u)); background: radial-gradient(closest-side, #ffffff, #bfe4ffcc 14%, #6fc3ff55 34%, transparent 70%), conic-gradient(from -2deg, #ffffff 0 4deg, transparent 4deg 90deg, #ffffff 90deg 94deg, transparent 94deg 180deg, #ffffff 180deg 184deg, transparent 184deg 270deg, #ffffff 270deg 274deg, transparent 274deg); mask-image: radial-gradient(closest-side, #000 20%, transparent 100%); }
-.feed-celebration-glass-mc { --gw: 280; left: calc(-34 * var(--u)); transform: rotate(8deg); }
-.feed-celebration-glass-dj { --gw: 280; left: calc(834 * var(--u)); transform: rotate(-8deg); }
-.feed-celebration-group { left: calc(7.9 * var(--g)); bottom: calc(17 * var(--g)); width: calc(76 * var(--g)); height: calc(75.6 * var(--g)); }
-.feed-celebration-suit { left: calc(20.3 * var(--g)); bottom: calc(16 * var(--g)); width: calc(27.8 * var(--g)); height: calc(78.5 * var(--g)); }
-.feed-celebration-singer { left: calc(6 * var(--g)); bottom: calc(16 * var(--g)); width: calc(30.8 * var(--g)); height: calc(55.7 * var(--g)); }
-.feed-celebration-duo { left: calc(30.5 * var(--g)); bottom: calc(16 * var(--g)); width: calc(43.2 * var(--g)); height: calc(52 * var(--g)); }
-.feed-celebration-singer-two { left: calc(57.6 * var(--g)); bottom: calc(16 * var(--g)); width: calc(28.4 * var(--g)); height: calc(53.5 * var(--g)); }
-.feed-celebration-mc { left: calc(28.4 * var(--g)); bottom: calc(14 * var(--g)); width: calc(35 * var(--g)); height: calc(80 * var(--g)); }
-.feed-celebration-dj { left: calc(27 * var(--g)); bottom: calc(14 * var(--g)); width: calc(38 * var(--g)); height: calc(78 * var(--g)); }
-.feed-celebration p.feed-celebration-strip { position: absolute; left: calc(24 * var(--u)); top: calc(968 * var(--u)); width: calc(1032 * var(--u)); height: calc(56 * var(--u)); display: flex; align-items: center; justify-content: space-between; padding: 0 calc(64 * var(--u)); background: #060a2ef2; border-radius: calc(10 * var(--u)); box-shadow: 0 0 calc(22 * var(--u)) #1d4bffaa, inset 0 0 0 calc(2 * var(--u)) #6fc3ff88; font-family: var(--font-brand); font-size: calc(23 * var(--u)); font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.feed-celebration-glass-saduli { --gw: 480; left: calc(70 * var(--u)); z-index: 1; }
+.feed-celebration-glass-radjata { --gw: 480; left: calc(530 * var(--u)); z-index: 1; }
+.feed-celebration-glass-mc { --gw: 290; left: calc(-56 * var(--u)); }
+.feed-celebration-glass-dj { --gw: 290; left: calc(846 * var(--u)); }
+.feed-celebration-group { left: calc(16.7 * var(--g)); bottom: calc(9 * var(--g)); width: calc(58.4 * var(--g)); height: calc(58 * var(--g)); }
+.feed-celebration-suit { left: calc(26.5 * var(--g)); bottom: calc(9 * var(--g)); width: calc(20.6 * var(--g)); height: calc(58 * var(--g)); }
+.feed-celebration-singer { left: calc(16 * var(--g)); bottom: calc(9 * var(--g)); width: calc(22.7 * var(--g)); height: calc(41.2 * var(--g)); }
+.feed-celebration-duo { left: calc(34.1 * var(--g)); bottom: calc(9 * var(--g)); width: calc(31.9 * var(--g)); height: calc(38.4 * var(--g)); }
+.feed-celebration-singer-two { left: calc(54.2 * var(--g)); bottom: calc(9 * var(--g)); width: calc(21 * var(--g)); height: calc(39.6 * var(--g)); }
+.feed-celebration-mc { left: calc(33.1 * var(--g)); bottom: calc(9 * var(--g)); width: calc(25.6 * var(--g)); height: calc(58 * var(--g)); }
+.feed-celebration-dj { left: calc(32 * var(--g)); bottom: calc(9 * var(--g)); width: calc(27.9 * var(--g)); height: calc(57 * var(--g)); }
+.feed-celebration p.feed-celebration-strip { position: absolute; left: calc(24 * var(--u)); top: calc(1180 * var(--u)); width: calc(1032 * var(--u)); height: calc(46 * var(--u)); display: flex; align-items: center; justify-content: space-between; padding: 0 calc(64 * var(--u)); background: #060a2ef2; border-radius: calc(10 * var(--u)); box-shadow: 0 0 calc(22 * var(--u)) #1d4bffaa, inset 0 0 0 calc(2 * var(--u)) #6fc3ff88; font-family: var(--font-brand); font-size: calc(23 * var(--u)); font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
 .feed-celebration-strip b { color: var(--ny-sky); }
-.feed-celebration-perks { position: absolute; top: calc(1098 * var(--u)); right: calc(72 * var(--u)); text-align: right; font-family: var(--ny-condensed); font-size: calc(40 * var(--u)); line-height: 1; letter-spacing: .02em; text-transform: uppercase; text-shadow: 0 calc(2 * var(--u)) calc(16 * var(--u)) var(--ny-night); }
-.feed-celebration-contact { position: absolute; top: calc(1282 * var(--u)); left: calc(72 * var(--u)); }
+.feed-celebration-perks { position: absolute; top: calc(1262 * var(--u)); left: calc(372 * var(--u)); font-family: var(--ny-condensed); font-size: calc(34 * var(--u)); color: var(--ny-sky); line-height: 1; letter-spacing: .02em; text-transform: uppercase; text-shadow: 0 calc(2 * var(--u)) calc(16 * var(--u)) var(--ny-night); }
+.feed-celebration-contact { position: absolute; top: calc(1332 * var(--u)); right: calc(72 * var(--u)); text-align: right; }
 .feed-celebration-contact small { display: block; font-family: var(--font-brand); font-size: calc(19 * var(--u)); font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
-.feed-celebration-contact b { display: block; font-family: var(--ny-condensed); font-weight: 400; font-size: calc(50 * var(--u)); line-height: 1.05; letter-spacing: .03em; }
-.feed-celebration-footer { position: absolute; top: calc(1274 * var(--u)); right: calc(72 * var(--u)); text-align: right; font-family: var(--font-brand); text-shadow: 0 calc(2 * var(--u)) calc(14 * var(--u)) var(--ny-night); }
+.feed-celebration-contact b { display: block; font-family: var(--ny-condensed); font-weight: 400; font-size: calc(44 * var(--u)); line-height: 1.05; letter-spacing: .03em; }
+.feed-celebration-footer { position: absolute; top: calc(1238 * var(--u)); right: calc(72 * var(--u)); text-align: right; font-family: var(--font-brand); text-shadow: 0 calc(2 * var(--u)) calc(14 * var(--u)) var(--ny-night); }
 .feed-celebration-footer b { display: block; font-size: calc(31 * var(--u)); font-weight: 800; text-transform: uppercase; }
 .feed-celebration-footer p { font-size: calc(23 * var(--u)); font-weight: 500; margin-top: calc(4 * var(--u)); }
 .feed-celebration-handle { position: absolute; bottom: calc(44 * var(--u)); left: 0; right: 0; text-align: center; font-family: var(--font-brand); font-size: calc(17 * var(--u)); font-weight: 500; letter-spacing: .08em; }

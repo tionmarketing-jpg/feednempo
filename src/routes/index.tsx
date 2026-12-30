@@ -53,8 +53,8 @@ import memeCoverAsset from "@/assets/nempo-ggs-meme-sampul-cium-ketek.jpg.asset.
 import memeCoverSceneAsset from "@/assets/nempo-ggs-meme-sampul-adegan.mp4.asset.json";
 import memeCoverVideoAsset from "@/assets/nempo-slide-18-video.mp4.asset.json";
 import memeAskAsset from "@/assets/nempo-ggs-meme-motor-catok.jpg.asset.json";
-import newYearBackground from "@/assets/newyear-neon-stage.jpg.asset.json";
-import newYearGlass from "@/assets/newyear-toast-glass-clear.png.asset.json";
+import newYearBackground from "@/assets/newyear-neon-bar.jpg.asset.json";
+import newYearGlass from "@/assets/newyear-foam-glass-clear.png.asset.json";
 import newYearRadjata from "@/assets/newyear-radjata.png.asset.json";
 import newYearDuo from "@/assets/newyear-duo.png.asset.json";
 import newYearSinger from "@/assets/newyear-singer.png.asset.json";
@@ -1071,12 +1071,11 @@ function CelebrationSlide({ number }: { number: number }) {
         <ul className="feed-celebration-acts"><li><small>Live on stage</small></li><li>{e.group}</li><li>{e.band}</li><li>{e.dj}</li><li>{e.mc}</li></ul>
         <div className="feed-celebration-heading"><h2>{e.title}</h2><p>{e.subtitle} <strong>{e.year}</strong></p></div>
         <div className="feed-celebration-cast">
-          <span className="feed-celebration-clink" aria-hidden="true" />
           <div className="feed-celebration-glass feed-celebration-glass-saduli">
             <div className="feed-celebration-pour">
               <img className="feed-celebration-group" src={newYearSaduli.url} alt="Sembilan pengisi Saduli Ragap di dalam gelas: lima penari berkebaya di depan dan empat pemain berbatik di belakang" width={1200} height={1193} />
             </div>
-            <img className="feed-celebration-shell" src={newYearGlass.url} alt="" width={730} height={985} />
+            <img className="feed-celebration-shell" src={newYearGlass.url} alt="" width={730} height={1030} />
           </div>
           <div className="feed-celebration-glass feed-celebration-glass-radjata">
             <div className="feed-celebration-pour">
@@ -1085,19 +1084,19 @@ function CelebrationSlide({ number }: { number: number }) {
               <img className="feed-celebration-singer-two" src={newYearSingerTwo.url} alt="Penyanyi tim Radjata duduk menyamping di stool" width={535} height={1010} />
               <img className="feed-celebration-duo" src={newYearDuo.url} alt="Dua anggota tim Radjata dengan setelan hitam" width={798} height={959} />
             </div>
-            <img className="feed-celebration-shell" src={newYearGlass.url} alt="" width={730} height={985} />
+            <img className="feed-celebration-shell" src={newYearGlass.url} alt="" width={730} height={1030} />
           </div>
           <div className="feed-celebration-glass feed-celebration-glass-mc">
             <div className="feed-celebration-pour">
               <img className="feed-celebration-mc" src={newYearMcBaru.url} alt="MC Aksal berkaus hitam dan berkacamata di dalam gelas" width={638} height={1445} />
             </div>
-            <img className="feed-celebration-shell" src={newYearGlass.url} alt="" width={730} height={985} />
+            <img className="feed-celebration-shell" src={newYearGlass.url} alt="" width={730} height={1030} />
           </div>
           <div className="feed-celebration-glass feed-celebration-glass-dj">
             <div className="feed-celebration-pour">
               <img className="feed-celebration-dj" src={newYearRadjata.url} alt="DJ Dityar memakai jaket hitam dan kacamata di dalam gelas" width={516} height={1055} />
             </div>
-            <img className="feed-celebration-shell" src={newYearGlass.url} alt="" width={730} height={985} />
+            <img className="feed-celebration-shell" src={newYearGlass.url} alt="" width={730} height={1030} />
           </div>
         </div>
         <p className="feed-celebration-strip"><span>One Night</span><b>{e.title} {e.year}</b><span>A New Chapter</span></p>
