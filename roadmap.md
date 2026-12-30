@@ -72,3 +72,4 @@
 - [x] Slide 29: foto Saduli tidak terpotong badannya (potongan diperiksa ulang).
 - [x] Slide 29: logo Saduli dihapus; nama pengisi rata: Saduli Ragap, Radjata, DJ Dityar, MC Aksal.
 - [x] Slide 29: grup Saduli diganti dengan sembilan foto potongan kiriman pengguna.
+- [x] Slide 29: gelas dihapus, kembali ke papan reklame (billboard); rapikan susunan, perbarui gambar unduhan, uji, simpan.
