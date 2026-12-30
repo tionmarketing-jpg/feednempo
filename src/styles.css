@@ -1699,28 +1699,28 @@
 .feed-celebration-heading strong { font-size: calc(41 * var(--u)); letter-spacing: .06em; }
 .feed-celebration-cast { position: absolute; left: calc(24 * var(--u)); top: calc(448 * var(--u)); width: calc(1032 * var(--u)); height: calc(520 * var(--u)); pointer-events: none; }
 .feed-celebration-cast img { position: absolute; object-fit: contain; object-position: bottom; filter: drop-shadow(0 0 calc(12 * var(--u)) #1b0a55aa); }
-.feed-celebration-group { left: calc(-10 * var(--u)); top: calc(136 * var(--u)); width: calc(386 * var(--u)); height: calc(384 * var(--u)); }
+.feed-celebration-group { left: calc(116 * var(--u)); top: calc(156 * var(--u)); width: calc(366 * var(--u)); height: calc(364 * var(--u)); }
 .feed-celebration-dj { left: calc(842 * var(--u)); top: calc(110 * var(--u)); width: calc(201 * var(--u)); height: calc(410 * var(--u)); }
-.feed-celebration-suit { left: calc(376 * var(--u)); top: calc(116 * var(--u)); width: calc(144 * var(--u)); height: calc(404 * var(--u)); }
-.feed-celebration-mc { left: calc(752 * var(--u)); top: calc(106 * var(--u)); width: calc(183 * var(--u)); height: calc(414 * var(--u)); }
-.feed-celebration-duo { left: calc(392 * var(--u)); top: calc(262 * var(--u)); width: calc(214 * var(--u)); height: calc(258 * var(--u)); }
-.feed-celebration-singer { left: calc(300 * var(--u)); top: calc(244 * var(--u)); width: calc(152 * var(--u)); height: calc(276 * var(--u)); }
-.feed-celebration-singer-two { left: calc(510 * var(--u)); top: calc(256 * var(--u)); width: calc(140 * var(--u)); height: calc(264 * var(--u)); }
-.feed-celebration-banai { left: calc(574 * var(--u)); top: calc(226 * var(--u)); width: calc(252 * var(--u)); height: calc(294 * var(--u)); }
-.feed-celebration ul.feed-celebration-names { position: absolute; left: calc(24 * var(--u)); top: calc(968 * var(--u)); width: calc(1032 * var(--u)); height: calc(74 * var(--u)); background: #060a2ef2; border-radius: calc(10 * var(--u)); box-shadow: 0 0 calc(22 * var(--u)) #1d4bffaa, inset 0 0 0 calc(2 * var(--u)) #6fc3ff88; font-family: var(--ny-condensed); font-size: calc(36 * var(--u)); line-height: 1; letter-spacing: .02em; text-transform: uppercase; }
-/* Each name is centred under its performer: the left values follow the cast positions above. */
+.feed-celebration-suit { left: calc(634 * var(--u)); top: calc(118 * var(--u)); width: calc(143 * var(--u)); height: calc(402 * var(--u)); }
+.feed-celebration-mc { left: calc(-8 * var(--u)); top: calc(106 * var(--u)); width: calc(183 * var(--u)); height: calc(414 * var(--u)); }
+.feed-celebration-duo { left: calc(650 * var(--u)); top: calc(264 * var(--u)); width: calc(213 * var(--u)); height: calc(256 * var(--u)); }
+.feed-celebration-singer { left: calc(558 * var(--u)); top: calc(246 * var(--u)); width: calc(151 * var(--u)); height: calc(274 * var(--u)); }
+.feed-celebration-singer-two { left: calc(767 * var(--u)); top: calc(258 * var(--u)); width: calc(139 * var(--u)); height: calc(262 * var(--u)); }
+.feed-celebration-banai { left: calc(372 * var(--u)); top: calc(182 * var(--u)); width: calc(288 * var(--u)); height: calc(338 * var(--u)); }
+.feed-celebration ul.feed-celebration-names { position: absolute; left: calc(24 * var(--u)); top: calc(968 * var(--u)); width: calc(1032 * var(--u)); height: calc(92 * var(--u)); background: #060a2ef2; border-radius: calc(10 * var(--u)); box-shadow: 0 0 calc(22 * var(--u)) #1d4bffaa, inset 0 0 0 calc(2 * var(--u)) #6fc3ff88; font-family: var(--ny-condensed); font-size: calc(36 * var(--u)); line-height: 1; letter-spacing: .02em; text-transform: uppercase; }
+/* Each name is centred under its performer: five evenly spaced slots that the cast positions above follow; widths are tuned so the names look equally large. */
 .feed-celebration-names li { position: absolute; top: 50%; transform: translate(-50%, -50%); white-space: nowrap; }
 .feed-celebration-names img { display: block; max-width: none; height: auto; }
-.feed-celebration-names li:nth-child(1) { left: calc(180 * var(--u)); }
-.feed-celebration-names li:nth-child(2) { left: calc(458 * var(--u)); }
-.feed-celebration-names li:nth-child(3) { left: calc(696 * var(--u)); }
-.feed-celebration-names li:nth-child(4) { left: calc(825 * var(--u)); }
-.feed-celebration-names li:nth-child(5) { left: calc(962 * var(--u)); }
-.feed-celebration-names li:nth-child(1) img { width: calc(226 * var(--u)); }
-.feed-celebration-names li:nth-child(2) img { width: calc(268 * var(--u)); }
-.feed-celebration-names li:nth-child(3) img { width: calc(100 * var(--u)); }
-.feed-celebration-names li:nth-child(4) img { width: calc(132 * var(--u)); }
-.feed-celebration-names li:nth-child(5) img { width: calc(116 * var(--u)); }
+.feed-celebration-names li:nth-child(1) { left: calc(92 * var(--u)); }
+.feed-celebration-names li:nth-child(1) img { width: calc(152 * var(--u)); }
+.feed-celebration-names li:nth-child(2) { left: calc(304 * var(--u)); }
+.feed-celebration-names li:nth-child(2) img { width: calc(190 * var(--u)); }
+.feed-celebration-names li:nth-child(3) { left: calc(516 * var(--u)); }
+.feed-celebration-names li:nth-child(3) img { width: calc(166 * var(--u)); }
+.feed-celebration-names li:nth-child(4) { left: calc(728 * var(--u)); }
+.feed-celebration-names li:nth-child(4) img { width: calc(204 * var(--u)); }
+.feed-celebration-names li:nth-child(5) { left: calc(940 * var(--u)); }
+.feed-celebration-names li:nth-child(5) img { width: calc(152 * var(--u)); }
 .feed-celebration-tagline { position: absolute; top: calc(1110 * var(--u)); left: calc(72 * var(--u)); display: grid; font-family: var(--ny-condensed); font-size: calc(38 * var(--u)); line-height: 1; letter-spacing: .02em; text-transform: uppercase; text-shadow: 0 calc(2 * var(--u)) calc(16 * var(--u)) var(--ny-night); }
 .feed-celebration-tagline b { font-weight: 400; color: var(--ny-sky); }
 .feed-celebration-perks { position: absolute; top: calc(1110 * var(--u)); right: calc(72 * var(--u)); text-align: right; font-family: var(--ny-condensed); font-size: calc(38 * var(--u)); line-height: 1; letter-spacing: .02em; text-transform: uppercase; text-shadow: 0 calc(2 * var(--u)) calc(16 * var(--u)) var(--ny-night); }

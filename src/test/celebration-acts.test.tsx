@@ -8,7 +8,7 @@ describe("New Year slide performers", () => {
     render(<Index selectedSlide={29} />);
     const list = screen.getByRole("list", { name: "Pengisi acara" });
     const names = within(list).getAllByRole("listitem").map((li) => li.textContent || li.querySelector("img")?.alt);
-    expect(names).toEqual(["Saduli Ragap", "Radjata", "Banai", "MC Aksal", "DJ Dityar"]);
+    expect(names).toEqual(["MC Aksal", "Saduli Ragap", "Banai", "Radjata", "DJ Dityar"]);
     expect(screen.queryByAltText("Saduli Ragap Entertainment")).toBeNull();
   });
 });

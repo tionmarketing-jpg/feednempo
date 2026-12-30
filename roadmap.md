@@ -79,3 +79,5 @@
 - [x] Slide 29: pasang nama DJ (kiriman IMG_7232) di bawah DJ yang fotonya menyamping.
 - [x] Slide 29: nama Saduli Ragap memakai jenis huruf dari logonya, tanpa lambang SR.
 - [x] Slide 29: nama MC Aksal memakai logo kiriman pengguna.
+- [x] Slide 29: tulisan Saduli Ragap bergaya huruf melengkung emas.
+- [x] Slide 29: ukuran nama pengisi disamakan, posisi orang dan nama seimbang.

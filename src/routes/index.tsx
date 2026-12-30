@@ -64,7 +64,7 @@ import newYearRadjataLogo from "@/assets/newyear-radjata-wordmark.png.asset.json
 import newYearBanai from "@/assets/newyear-banai.png.asset.json";
 import newYearBanaiLogo from "@/assets/newyear-banai-wordmark.png.asset.json";
 import newYearAksalLogo from "@/assets/newyear-aksal-wordmark.png.asset.json";
-import newYearSaduliTulisan from "@/assets/newyear-saduli-huruf.png.asset.json";
+import newYearSaduliTulisan from "@/assets/newyear-saduli-kaligrafi.png.asset.json";
 import newYearDityarLogo from "@/assets/newyear-dityar-wordmark.png.asset.json";
 import newYearSaduli from "@/assets/newyear-saduli-sembilan.png.asset.json";
 import newYearGscLogo from "@/assets/newyear-gsc-logo.jpg.asset.json";
@@ -1076,20 +1076,20 @@ function CelebrationSlide({ number }: { number: number }) {
         </header>
         <div className="feed-celebration-heading"><h2>{e.title}</h2><p>{e.subtitle} <strong>{e.year}</strong></p></div>
         <div className="feed-celebration-cast">
-          <img className="feed-celebration-group" src={newYearSaduli.url} alt="Sembilan pengisi Saduli Ragap: lima penari berkebaya di depan dan empat pemain berbatik di belakang" width={1200} height={1193} />
           <img className="feed-celebration-banai" src={newYearBanai.url} alt="Banai berjaket hitam dengan kacamata di atas kepala" width={1086} height={1269} />
-          <img className="feed-celebration-dj" src={newYearRadjata.url} alt="DJ Dityar memakai jaket hitam dan kacamata" width={516} height={1055} />
-          <img className="feed-celebration-suit" src={newYearMc.url} alt="Anggota tim Radjata mengenakan setelan krem" width={552} height={1559} />
           <img className="feed-celebration-mc" src={newYearMcBaru.url} alt="MC berkaus hitam dan berkacamata" width={638} height={1445} />
+          <img className="feed-celebration-dj" src={newYearRadjata.url} alt="DJ Dityar memakai jaket hitam dan kacamata" width={516} height={1055} />
+          <img className="feed-celebration-group" src={newYearSaduli.url} alt="Sembilan pengisi Saduli Ragap: lima penari berkebaya di depan dan empat pemain berbatik di belakang" width={1200} height={1193} />
+          <img className="feed-celebration-suit" src={newYearMc.url} alt="Anggota tim Radjata mengenakan setelan krem" width={552} height={1559} />
           <img className="feed-celebration-duo" src={newYearDuo.url} alt="Dua anggota tim Radjata dengan setelan hitam" width={798} height={959} />
           <img className="feed-celebration-singer" src={newYearSinger.url} alt="Penyanyi tim Radjata duduk di stool" width={663} height={1193} />
           <img className="feed-celebration-singer-two" src={newYearSingerTwo.url} alt="Penyanyi tim Radjata duduk menyamping di stool" width={535} height={1010} />
         </div>
         <ul className="feed-celebration-names" aria-label="Pengisi acara">
-          <li><img src={newYearSaduliTulisan.url} alt={e.group} width={806} height={155} /></li>
-          <li><img src={newYearRadjataLogo.url} alt={e.band} width={814} height={123} /></li>
-          <li><img src={newYearBanaiLogo.url} alt={e.guest} width={922} height={325} /></li>
           <li><img src={newYearAksalLogo.url} alt={e.mc} width={900} height={399} /></li>
+          <li><img src={newYearSaduliTulisan.url} alt={e.group} width={1000} height={285} /></li>
+          <li><img src={newYearBanaiLogo.url} alt={e.guest} width={922} height={325} /></li>
+          <li><img src={newYearRadjataLogo.url} alt={e.band} width={814} height={123} /></li>
           <li><img src={newYearDityarLogo.url} alt={e.dj} width={900} height={410} /></li>
         </ul>
         <p className="feed-celebration-tagline"><span>One Night</span><b>{e.title} {e.year}</b><span>A New Chapter</span></p>
