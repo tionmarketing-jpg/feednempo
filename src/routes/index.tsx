@@ -52,12 +52,10 @@ import memeKeratinAsset from "@/assets/nempo-ggs-meme-keratin-cowok-pendek.jpg.a
 import memeCoverAsset from "@/assets/nempo-ggs-meme-sampul-cium-ketek.jpg.asset.json";
 import memeCoverSceneAsset from "@/assets/nempo-ggs-meme-sampul-adegan.mp4.asset.json";
 import memeCoverVideoAsset from "@/assets/nempo-slide-18-video.mp4.asset.json";
+import gscCube from "@/assets/gsc_kubus_foto.jpg.asset.json";
 import gscHall from "@/assets/gsc_ruang_dalam.jpg.asset.json";
-import gscCrowd from "@/assets/gsc_ruang_kumpul.jpg.asset.json";
-import gscMusic from "@/assets/gsc_live_music.jpg.asset.json";
-import gscTerrace from "@/assets/gsc_teras.jpg.asset.json";
-import locationVideo from "@/assets/nempo-slide-30-video-preview.mp4.asset.json";
-import locationVideoHd from "@/assets/nempo-slide-30-video-hd.mp4.asset.json";
+import locationVideo from "@/assets/nempo-slide-30-kubus-preview.mp4.asset.json";
+import locationVideoHd from "@/assets/nempo-slide-30-kubus-hd.mp4.asset.json";
 import newYearVideo from "@/assets/nempo-slide-29-video-preview.mp4.asset.json";
 import newYearVideoHd from "@/assets/nempo-slide-29-video-hd.mp4.asset.json";
 import memeAskAsset from "@/assets/nempo-ggs-meme-motor-catok.jpg.asset.json";
@@ -1129,11 +1127,6 @@ function CelebrationSlide({ number }: { number: number }) {
   );
 }
 
-const locationPhotos = [
-  { src: gscTerrace.url, label: "Teras", alt: "Teras Good Story Cafe dengan meja bundar dan lampu hangat" },
-  { src: gscCrowd.url, label: "Ruang kumpul", alt: "Pengunjung duduk ramai di ruang sofa Good Story Cafe" },
-  { src: gscMusic.url, label: "Live music", alt: "Penyanyi tampil di panggung Good Story Cafe" },
-];
 
 function LocationSlide({ number }: { number: number }) {
   const e = newYearEvent;
@@ -1145,8 +1138,7 @@ function LocationSlide({ number }: { number: number }) {
           <SlideBrand />
           <img className="feed-celebration-gsc" src={newYearGscLogo.url} alt="Good Story Cafe" width={100} height={100} />
         </header>
-        <div className="feed-location-heading"><p>Lokasi {e.title} {e.subtitle} {e.year}</p><h2>{e.venue}</h2></div>
-        <ul className="feed-location-photos">{locationPhotos.map((photo) => <li key={photo.label}><img src={photo.src} alt={photo.alt} width={800} height={860} /><span>{photo.label}</span></li>)}</ul>
+        <img className="feed-location-cube" src={gscCube.url} alt="Foto ruang dalam Good Story Cafe tersusun di sisi kubus rubik" width={1601} height={1601} />
         <div className="feed-location-info">
           <time className="feed-celebration-plate" dateTime="2026-12-31">{e.date}</time>
           <div className="feed-celebration-plate"><b>@ {e.venue}</b><p>{e.address}</p></div>
