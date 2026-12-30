@@ -67,3 +67,5 @@
 - [x] Salin kode, slide, gambar unduhan, dan tes; tes lulus.
 - [x] Unggah ulang 36 gambar/video slide (src/assets) ke proyek ini.
 - [x] Buat gambar unduhan slide 29.
+- [x] Slide 29: grup Saduli Ragap diganti gabungan sembilan foto kiriman (lima penari di depan, empat pemain berbatik di belakang).
+- [ ] Slide 29: layar (papan reklame) dan foto pengisi dibesarkan, orangnya tampak keluar dari layar.

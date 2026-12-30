@@ -60,8 +60,7 @@ import newYearSinger from "@/assets/newyear-singer.png.asset.json";
 import newYearMc from "@/assets/newyear-mc.png.asset.json";
 import newYearMcBaru from "@/assets/newyear-mc-kacamata.png.asset.json";
 import newYearSingerTwo from "@/assets/newyear-singer-two.png.asset.json";
-import newYearSaduli from "@/assets/newyear-saduli-kendang.png.asset.json";
-import newYearPenari from "@/assets/newyear-saduli-penari.png.asset.json";
+import newYearSaduli from "@/assets/newyear-saduli-tim.png.asset.json";
 import newYearSaduliLogo from "@/assets/newyear-saduli-logo.png.asset.json";
 import newYearGscLogo from "@/assets/newyear-gsc-logo.jpg.asset.json";
 const kopdarBackgroundUrl = "/nempo-kopdar-pastel-bg.jpg";
@@ -1071,14 +1070,13 @@ function CelebrationSlide({ number }: { number: number }) {
         <ul className="feed-celebration-acts"><li><small>Live on stage</small></li><li>{e.mc}</li><li>{e.dj}</li><li>{e.group}</li></ul>
         <div className="feed-celebration-heading"><h2>{e.title}</h2><p>{e.subtitle} <strong>{e.year}</strong></p></div>
         <div className="feed-celebration-cast">
-          <img className="feed-celebration-group" src={newYearSaduli.url} alt="Para pengisi Saduli Ragap tertawa sambil memanggul kendang" width={1439} height={1102} />
+          <img className="feed-celebration-group" src={newYearSaduli.url} alt="Sembilan pengisi Saduli Ragap: lima penari berkebaya di depan dan empat pemain berbatik di belakang" width={1200} height={913} />
           <img className="feed-celebration-dj" src={newYearRadjata.url} alt="DJ Dityar memakai jaket hitam dan kacamata" width={516} height={1055} />
           <img className="feed-celebration-suit" src={newYearMc.url} alt="Anggota tim Radjata mengenakan setelan krem" width={552} height={1559} />
           <img className="feed-celebration-mc" src={newYearMcBaru.url} alt="MC berkaus hitam dan berkacamata" width={638} height={1445} />
           <img className="feed-celebration-duo" src={newYearDuo.url} alt="Dua anggota tim Radjata dengan setelan hitam" width={798} height={959} />
           <img className="feed-celebration-singer" src={newYearSinger.url} alt="Penyanyi tim Radjata duduk di stool" width={663} height={1193} />
           <img className="feed-celebration-singer-two" src={newYearSingerTwo.url} alt="Penyanyi tim Radjata duduk menyamping di stool" width={535} height={1010} />
-          <img className="feed-celebration-dancers" src={newYearPenari.url} alt="Tiga penari Bajidor Saduli Ragap berkebaya ungu sedang tertawa" width={691} height={464} />
         </div>
         <p className="feed-celebration-strip"><span>One Night</span><b>{e.title} {e.year}</b><span>A New Chapter</span></p>
         <section className="feed-celebration-saduli"><img className="feed-celebration-saduli-logo" src={newYearSaduliLogo.url} alt="Saduli Ragap Entertainment" width={1596} height={1211} /><div><small>Bajidoran & Live Entertainment</small><h3>{e.group}</h3><p>Kendang Jaipong · Penari Bajidor · DJ Set</p></div></section>
