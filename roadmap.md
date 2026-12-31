@@ -104,3 +104,6 @@
 - [x] Slide 29: video versi story (9:16, 2160x3840) dengan tombol "Video story".
 - [x] Slide 29: video story desain penuh 9:16, langit dan kota diteruskan sampai tepi, tanpa bagian buram.
 - [x] Slide 29: video story disusun ulang untuk layar HP, tulisan dibesarkan dan berada di area aman story.
+
+# Slide 31: Minimal order New Year
+- [x] Slide pengumuman minimal order Rp100.000 per orang untuk malam New Year, dengan gambar unduhan dan tes.

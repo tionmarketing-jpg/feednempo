@@ -1072,6 +1072,8 @@ const newYearEvent = {
   contact: "08211612930",
   closing: ["Satu malam,", "sejuta cerita"],
   organizer: "nempo.id",
+  minOrder: "Rp100.000",
+  minOrderUnit: "per orang",
 };
 
 /** Animated version of a slide, laid over the still so reduced motion and failed playback keep the design. */
@@ -1151,6 +1153,34 @@ function LocationSlide({ number }: { number: number }) {
   );
 }
 
+function MinOrderSlide({ number }: { number: number }) {
+  const e = newYearEvent;
+  return (
+    <article className="feed-frame" aria-label={`Slide ${number}: Minimal order ${e.minOrder} ${e.minOrderUnit} di malam New Year`}>
+      <div className="feed-slide feed-celebration feed-location feed-order">
+        <img className="feed-bg" src={newYearBackground.url} alt="" width={2592} height={3456} fetchPriority="high" />
+        <header className="feed-celebration-header">
+          <SlideBrand />
+          <img className="feed-celebration-gsc" src={newYearGscLogo.url} alt="Good Story Cafe" width={100} height={100} />
+        </header>
+        <p className="feed-order-label">Info hari ini</p>
+        <section className="feed-order-card" aria-label="Minimal order">
+          <small>{e.title} {e.subtitle} {e.year}</small>
+          <h2>Minimal Order</h2>
+          <strong>{e.minOrder}</strong>
+          <span>{e.minOrderUnit}</span>
+          <p>Berlaku malam ini di {e.venue}</p>
+        </section>
+        <div className="feed-location-info">
+          <time className="feed-celebration-plate" dateTime="2026-12-31">{e.date}</time>
+          <div className="feed-celebration-plate"><b>@ {e.venue}</b><p>{e.address}</p></div>
+        </div>
+        <p className="feed-location-contact">Info & reservasi <strong>{e.contact}</strong></p>
+      </div>
+    </article>
+  );
+}
+
 const deck: { title: string; content: ReactNode; video?: string; /** 9:16 cut of the video for stories. */ story?: string }[] = [
   { title: "Tahun Baruan, Kamu ke Mana?", content: <NewYearSlide /> },
   { title: "Open Recruitment", content: <RecruitmentSlide /> },
@@ -1173,6 +1203,7 @@ const deck: { title: string; content: ReactNode; video?: string; /** 9:16 cut of
   { title: "Kalian Mau Treatment Apa?", content: <AskSlide number={MEME_FIRST_SLIDE + ggsMemes.length} /> },
   { title: "New Year Celebration · GSC", content: <CelebrationSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 1} />, video: newYearVideoHd.url, story: newYearVideoStory.url },
   { title: "Lokasi Good Story Cafe", content: <LocationSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 2} />, video: locationVideoHd.url },
+  { title: "Minimal Order New Year", content: <MinOrderSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 3} /> },
 ];
 
 function FeedPage() {
