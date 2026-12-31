@@ -58,6 +58,11 @@ import locationVideo from "@/assets/nempo-slide-30-kubus-preview.mp4.asset.json"
 import locationVideoHd from "@/assets/nempo-slide-30-kubus-hd.mp4.asset.json";
 import newYearVideo from "@/assets/nempo-slide-29-video-preview.mp4.asset.json";
 import newYearVideoHd from "@/assets/nempo-slide-29-video-hd.mp4.asset.json";
+import orderBackground from "@/assets/newyear-order-latar.jpg.asset.json";
+import orderBalloon from "@/assets/newyear-balon-2027.png.asset.json";
+import orderCoffee from "@/assets/newyear-order-kopi.png.asset.json";
+import orderDrinks from "@/assets/newyear-order-minuman.png.asset.json";
+import orderDisco from "@/assets/newyear-disko.png.asset.json";
 import newYearVideoStory from "@/assets/nempo-slide-29-video-hp-story.mp4.asset.json";
 import memeAskAsset from "@/assets/nempo-ggs-meme-motor-catok.jpg.asset.json";
 import newYearBackground from "@/assets/newyear-neon-fireworks-hd.jpg.asset.json";
@@ -1158,19 +1163,24 @@ function MinOrderSlide({ number }: { number: number }) {
   return (
     <article className="feed-frame" aria-label={`Slide ${number}: Minimal order ${e.minOrder} ${e.minOrderUnit} di malam New Year`}>
       <div className="feed-slide feed-celebration feed-location feed-order">
-        <img className="feed-bg" src={newYearBackground.url} alt="" width={2592} height={3456} fetchPriority="high" />
+        <img className="feed-bg" src={orderBackground.url} alt="" width={2160} height={2880} fetchPriority="high" />
         <header className="feed-celebration-header">
           <SlideBrand />
           <img className="feed-celebration-gsc" src={newYearGscLogo.url} alt="Good Story Cafe" width={100} height={100} />
         </header>
-        <p className="feed-order-label">Info hari ini</p>
+        <img className="feed-order-disco" src={orderDisco.url} alt="" width={1024} height={1024} />
+        <img className="feed-order-disco feed-order-disco-right" src={orderDisco.url} alt="" width={1024} height={1024} />
+        <img className="feed-order-balloon" src={orderBalloon.url} alt={`Balon emas ${e.year}`} width={1536} height={640} />
         <section className="feed-order-card" aria-label="Minimal order">
           <small>{e.title} {e.subtitle} {e.year}</small>
           <h2>Minimal Order</h2>
           <strong>{e.minOrder}</strong>
           <span>{e.minOrderUnit}</span>
-          <p>Berlaku malam ini di {e.venue}</p>
+          <p>Berlaku malam ini<br /> di {e.venue}</p>
         </section>
+        <p className="feed-order-label">Info hari ini</p>
+        <img className="feed-order-prop" src={orderCoffee.url} alt="" width={1024} height={1024} />
+        <img className="feed-order-prop feed-order-prop-right" src={orderDrinks.url} alt="" width={1024} height={1024} />
         <div className="feed-location-info">
           <time className="feed-celebration-plate" dateTime="2026-12-31">{e.date}</time>
           <div className="feed-celebration-plate"><b>@ {e.venue}</b><p>{e.address}</p></div>
